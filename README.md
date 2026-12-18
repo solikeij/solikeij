@@ -2,9 +2,9 @@
 
 <!-- HEADER / SERIAL BANNER -->
 <p>
-  <code>KJ—524</code> &nbsp;•&nbsp; 
-  <code>FAVORED / 524</code> &nbsp;•&nbsp; 
-  <code>VOL. 01</code> &nbsp;•&nbsp; 
+  <code>KJ—524</code> &nbsp;•&nbsp;
+  <code>FAVORED / 524</code> &nbsp;•&nbsp;
+  <code>VOL. 01</code> &nbsp;•&nbsp;
   <code>A WORK IN PROGRESS</code>
 </p>
 
@@ -12,9 +12,10 @@
 <h3>King James De Matta</h3>
 
 <p>
-  <strong>Front-end Developer</strong> &nbsp;•&nbsp; 
-  <strong>App Developer</strong> &nbsp;•&nbsp; 
-  <strong>Video Editor</strong> &nbsp;•&nbsp; 
+  <strong>Full-Stack Developer</strong> &nbsp;•&nbsp;
+  <strong>Backend Developer</strong> &nbsp;•&nbsp;
+  <strong>Mobile Developer</strong> &nbsp;•&nbsp;
+  <strong>Video Editor</strong> &nbsp;•&nbsp;
   <strong>Musician</strong>
 </p>
 
@@ -34,87 +35,191 @@
 
 ---
 
-### ✳ Behind the Alias // `(02)`
+### ✳ Behind the Alias
+
+Hi, I’m **King James De Matta** — you can call me **keij.**  
+I’m a third-year **BSIT** student building full-stack web apps, backend systems, and **Kotlin / Flutter** mobile applications, while also enjoying UI design, video editing, and cinematic visuals.
 
 ```yaml
-Alias: Keij
+Alias: keij
 Name: King James E. De Matta
-Role: 3rd Year BSIT Student (Information Technology) | Frontend Developer, Game Developer, Mobile Developer
+Role: 3rd Year BSIT Student (Information Technology) | Full-Stack, Backend & Mobile Developer
+Interests: Web Design, Video Editing, Musician, Gamer
+Motto: "All things work together for Good, for those who Love God"
 ```
 
 ---
 
-### 🛠️ The Toolkit // ``
+### 🛠️ The Toolkit
 
-<p><strong>Languages & Code</strong></p>
+<p><strong>Languages & Core</strong></p>
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,dart,java,kotlin,cpp,cs,php,html,css&theme=dark" alt="Languages" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,html,css,js,ts,php,cpp,kotlin,cs,dart&theme=dark" alt="Languages and Core" /></a>
 </p>
 
-<p><strong>Frameworks, Cloud & Platforms</strong></p>
+<p><strong>Frameworks, Databases & Cloud</strong></p>
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=flutter,react,tailwind,bootstrap,vite,mysql,docker,git,github,aws&theme=dark" alt="Frameworks & Tools" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,laravel,flutter,tailwind,bootstrap,vite,mysql,docker,aws&theme=dark" alt="Frameworks, Databases, and Cloud" /></a>
 </p>
 
-<p><strong>Design, Creative & AI</strong></p>
+<p><strong>Platforms & Dev Tools</strong></p>
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma,canva&theme=dark" alt="Design Tools" /></a>
-  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" height="48" alt="CapCut" />
-  <img src="https://img.shields.io/badge/Aseprite-7D26CD?style=for-the-badge&logo=aseprite&logoColor=white" height="48" alt="Aseprite" />
-  <img src="https://img.shields.io/badge/Gemini-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white" height="48" alt="Gemini" />
-  <img src="https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge&logo=openai&logoColor=white" height="48" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white" height="48" alt="Claude" />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,vercel,replit&theme=dark" alt="Platforms and Dev Tools" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Roblox Studio" />
+</p>
+
+<p><strong>Creative & Workflow</strong></p>
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma,notion&theme=dark" alt="Figma and Notion" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" alt="CapCut" />
+  <img src="https://img.shields.io/badge/Aseprite-7D26CD?style=for-the-badge&logo=aseprite&logoColor=white" alt="Aseprite" />
+</p>
+
+<p><strong>AI Tools</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude_Code-17191c?style=for-the-badge&logo=anthropic&logoColor=D97706" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Codex-17191c?style=for-the-badge&logo=openai&logoColor=00A67E" alt="Codex" />
+  <img src="https://img.shields.io/badge/Gemini-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/OpenCode-17191c?style=for-the-badge&logoColor=white" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Antigravity-69a5ff?style=for-the-badge&logoColor=17191c" alt="Antigravity" />
 </p>
 
 ---
 
-### 📂 Featured Project Files // ``
+### 📂 Project Files
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/solikeij/PennyLedger">🪙 PennyLedger</a> <code>[ONGOING]</code></h4>
-      <p>Personal budget tracker for monitoring expenses and achieving savings goals.</p>
+      <h4><a href="https://github.com/solikeij/PennyLedger">🪙 PennyLedger</a></h4>
+      <p>Personal budget and expense tracker for cash, GCash, Maya, and bank cards with category budgets, savings goals, printable reports, CSV export, and light/dark mode.</p>
       <p>
-        <img src="https://img.shields.io/badge/Focus-Finance%20%26%20Budgeting-69a5ff?style=flat-square" alt="Category" />
-        <img src="https://img.shields.io/badge/Status-In%20Active%20Dev-yellow?style=flat-square" alt="Status" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
       </p>
       <p>↳ <a href="https://github.com/solikeij/PennyLedger"><strong>View Repository ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/solikeij/student-records-crud">🎓 Student Records CRUD</a></h4>
+      <p>Academic database management portal for registering, searching, updating, and analyzing student enrollment records with real-time course mix and year-level analytics.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.3" />
+        <img src="https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL 8" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+      <p>↳ <a href="https://github.com/solikeij/student-records-crud"><strong>View Repository ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://my-project-portfolio-keij.vercel.app/#projects">📍 Where Did I Put It?</a></h4>
+      <p>Kotlin Android item-logging and zone tracker for recording belongings with photos, custom zones, tags, a zone map view, and logged/found status switching.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+        <img src="https://img.shields.io/badge/Material_3-17191c?style=flat-square&logoColor=white" alt="Material 3" />
+      </p>
+      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#projects"><strong>View on Portfolio ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://my-project-portfolio-keij.vercel.app/#projects">📚 Campus Library</a></h4>
+      <p>Dark-themed Kotlin Android school library catalog with title, author, and ISBN-13 search, category filter chips, availability badges, and borrow/return tracking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+        <img src="https://img.shields.io/badge/Material_3-17191c?style=flat-square&logoColor=white" alt="Material 3" />
+        <img src="https://img.shields.io/badge/CRUD-69a5ff?style=flat-square&logoColor=white" alt="CRUD" />
+      </p>
+      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#projects"><strong>View on Portfolio ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://my-project-portfolio-keij.vercel.app/#projects">✅ TaskNote</a></h4>
+      <p>Focused Kotlin Android task and notes app with cloud sync status, offline device access, to-do/completed counters, and quick task management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+        <img src="https://img.shields.io/badge/Cloud_Sync-69a5ff?style=flat-square&logoColor=white" alt="Cloud Sync" />
+        <img src="https://img.shields.io/badge/Offline_Storage-17191c?style=flat-square&logoColor=white" alt="Offline Storage" />
+      </p>
+      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#projects"><strong>View on Portfolio ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://my-project-portfolio-keij.vercel.app/#projects">🛒 MiniMart</a></h4>
+      <p>Clean Kotlin Android grocery and mini-mart shopping list app with product search, quantity steppers, and a live Philippine Peso checkout bar.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+        <img src="https://img.shields.io/badge/Material_3-17191c?style=flat-square&logoColor=white" alt="Material 3" />
+      </p>
+      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#projects"><strong>View on Portfolio ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://spotify-signup-page-itp-107-midterm.vercel.app/">🎧 Spotify-Inspired Sign-Up</a></h4>
-      <p>Sign-up UI inspired by Spotify with dark styling and signature green accents.</p>
+      <p>Sign-up screen app inspired by Spotify with dark styling and signature green accents.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
       </p>
       <p>↳ <a href="https://spotify-signup-page-itp-107-midterm.vercel.app/"><strong>Live Demo ↗</strong></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://instagram-dark-lab.vercel.app/">📸 Instagram-Inspired Screens</a></h4>
-      <p>Dark theme concept application featuring sign-up, sign-in, and home feed views.</p>
+      <p>Dark-themed concept application featuring sign-up, sign-in, and home feed views.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
       </p>
       <p>↳ <a href="https://instagram-dark-lab.vercel.app/"><strong>Live Demo ↗</strong></a></p>
     </td>
+  </tr>
+</table>
+
+> 🎬 **Video Editing Showcase** — A collection of video edits, cinematic visuals, rhythm, and color grading.  
+> ↳ [**Watch My Video Editing Portfolio ↗**](https://my-project-portfolio-keij.vercel.app/#videos)
+
+---
+
+### 🏆 Earned Certificates
+
+<table>
+  <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://my-project-portfolio-keij.vercel.app/#videos">🎬 Video Editing Showcase</a></h4>
-      <p>Curated edits, cinematic cuts, color grading, and visual storytelling.</p>
+      <h4><a href="https://my-project-portfolio-keij.vercel.app/#certificates">☁️ Introduction to Amazon EC2</a></h4>
+      <p><strong>AWS Training & Certification</strong></p>
       <p>
-        <img src="https://img.shields.io/badge/Motion-Cinematic%20Edits-white?style=flat-square&logo=film&labelColor=17191c" alt="Video" />
+        <img src="https://img.shields.io/badge/Completion_Certificate-69a5ff?style=flat-square&logo=amazonaws&logoColor=white" alt="Completion Certificate" />
+        <img src="https://img.shields.io/badge/Sep_26,_2026-17191c?style=flat-square" alt="September 26, 2026" />
       </p>
-      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#videos"><strong>Watch Showcase ↗</strong></a></p>
+      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#certificates"><strong>Inspect Credential ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://my-project-portfolio-keij.vercel.app/#certificates">🚀 Skill Builder: Genesis</a></h4>
+      <p><strong>University of Cabuyao / AWS Student Builder Group – UC</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Certificate_of_Participation-69a5ff?style=flat-square&logo=amazonaws&logoColor=white" alt="Certificate of Participation" />
+        <img src="https://img.shields.io/badge/Sep_26,_2026-17191c?style=flat-square" alt="September 26, 2026" />
+      </p>
+      <p>↳ <a href="https://my-project-portfolio-keij.vercel.app/#certificates"><strong>Inspect Credential ↗</strong></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📊 Github Telemetry // `524`
+### 📊 GitHub Telemetry // `524`
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=solikeij&show_icons=true&theme=tokyonight&bg_color=17191c&title_color=69a5ff&text_color=e6edf3&icon_color=69a5ff&border_color=2b313a&hide_border=false" alt="King James's GitHub Stats" height="155"/>
@@ -154,4 +259,3 @@ Role: 3rd Year BSIT Student (Information Technology) | Frontend Developer, Game 
 <code>FEARFULLY AND WONDERFULLY MADE.</code> &nbsp;•&nbsp; <code>FAVORED / 524</code> &nbsp;•&nbsp; <code>END OF TRANSMISSION ✳</code>
 
 </div>
-
