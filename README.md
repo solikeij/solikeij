@@ -6,7 +6,7 @@
   <code>VOL. 01</code>
 </p>
 
-# ↘ keij<span style="color:#69a5ff;">.</span>
+# keij<span style="color:#69a5ff;">.</span>
 <h3>King James De Matta</h3>
 
 <a href="https://my-project-portfolio-keij.vercel.app/" target="_blank">
