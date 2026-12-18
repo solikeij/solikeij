@@ -40,12 +40,6 @@
 
 Third-year **BSIT** student building full-stack web apps, backend systems, and **Kotlin / Flutter** mobile apps—alongside UI design, video editing, and music.
 
-```yaml
-Alias: keij (King James E. De Matta)
-Focus: Full-Stack Web, Backend Systems, Mobile Apps (Kotlin & Flutter), Video Editing
-Motto: "All things work together for Good, for those who Love God"
-```
-
 ---
 
 ### 🛠️ Core Stack
