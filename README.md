@@ -21,7 +21,7 @@
   <strong>Musician</strong>
 </p>
 
-<p><em>"Fearfully and wonderfully made."</em></p>
+<p><em>"Create, Build and Improve"</em></p>
 
 <p>
   <a href="https://my-project-portfolio-keij.vercel.app/" target="_blank">
