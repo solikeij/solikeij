@@ -1,5 +1,12 @@
 <div align="center">
 
+<!-- ANIMATED PIXEL KEYBOARD BANNER -->
+<a href="https://my-project-portfolio-keij.vercel.app/" target="_blank">
+  <img src="./assets/banner.svg" alt="keij. — King James De Matta" width="100%" />
+</a>
+
+<br><br>
+
 <!-- HEADER / SERIAL BANNER -->
 <p>
   <code>KJ—524</code> &nbsp;•&nbsp;
