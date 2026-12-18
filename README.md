@@ -51,7 +51,7 @@ Third-year **BSIT** student building full-stack web apps, backend systems, and *
 </p>
 
 <p align="center">
-  <sub>Plus CapCut, Aseprite, Notion, and AI dev tools — <a href="https://my-project-portfolio-keij.vercel.app/#stack"><strong>view full 37-tool stack ↗</strong></a></sub>
+  <sub><a href="https://my-project-portfolio-keij.vercel.app/#stack"><strong>view full 37-tool stack ↗</strong></a></sub>
 </p>
 
 ---
