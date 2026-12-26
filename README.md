@@ -1,9 +1,5 @@
 <div align="center">
 
-<p>
-  <code>↘ KEIJ.</code>
-</p>
-
 <p align="center">
   <a href="https://my-project-portfolio-keij.vercel.app/" target="_blank"><img src="./assets/hero-room.svg" alt="keij. — Cozy night pixel-art coding workspace" width="100%" /></a><br>
   <a href="https://my-project-portfolio-keij.vercel.app/#about" target="_blank"><img src="./assets/about-card.svg" alt="About King James De Matta — keij." width="100%" /></a><br>
