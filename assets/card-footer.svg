@@ -11,19 +11,19 @@
     }
   </style>
 
-  <rect x="0.5" y="0.5" width="839" height="41" rx="10" fill="#17191c" stroke="#303235" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="41" rx="10" fill="#f7f8fa" stroke="#cfd6e2" stroke-width="1"/>
 
   <g>
-    <circle cx="8" cy="8" r="1.4" fill="#3c4048"/>
-    <circle cx="832" cy="8" r="1.4" fill="#3c4048"/>
-    <circle cx="8" cy="34" r="1.4" fill="#3c4048"/>
-    <circle cx="832" cy="34" r="1.4" fill="#3c4048"/>
+    <circle cx="8" cy="8" r="1.4" fill="#adb6c4"/>
+    <circle cx="832" cy="8" r="1.4" fill="#adb6c4"/>
+    <circle cx="8" cy="34" r="1.4" fill="#adb6c4"/>
+    <circle cx="832" cy="34" r="1.4" fill="#adb6c4"/>
   </g>
 
-  <rect class="status-led" x="24" y="17" width="8" height="8" fill="#72a7ff" shape-rendering="crispEdges"/>
-  <text x="40" y="25" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#f2f3ee">FEARFULLY AND WONDERFULLY MADE.</text>
+  <rect class="status-led" x="24" y="17" width="8" height="8" fill="#255bfa" shape-rendering="crispEdges"/>
+  <text x="40" y="25" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#101114">FEARFULLY AND WONDERFULLY MADE.</text>
 
   <text x="816" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">
-    <tspan fill="#8b919c">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="#72a7ff" font-weight="700">✳</tspan>
+    <tspan fill="#5a6270">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="#255bfa" font-weight="700">✳</tspan>
   </text>
 </svg>

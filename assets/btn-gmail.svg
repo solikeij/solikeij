@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 42" width="114" height="42" role="img" aria-label="Email">
   <title>Email</title>
 
-  <rect x="0.5" y="0.5" width="113" height="41" rx="9" fill="#17191c" stroke="#303235" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="113" height="41" rx="9" fill="#f7f8fa" stroke="#cfd6e2" stroke-width="1"/>
   <rect x="7" y="13" width="2.5" height="16" rx="1" fill="#ea4335" opacity="0.9"/>
-  <circle cx="106" cy="8" r="1.4" fill="#3c4048"/>
+  <circle cx="106" cy="8" r="1.4" fill="#adb6c4"/>
 
   <g shape-rendering="crispEdges">
     <rect x="17" y="15" width="12" height="2" fill="#ea4335"/>
@@ -19,5 +19,5 @@
       <rect x="17" y="25" width="12" height="2" fill="#ea4335"/>
   </g>
 
-  <text x="36" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f2f3ee">Email</text>
+  <text x="36" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#101114">Email</text>
 </svg>
