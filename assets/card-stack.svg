@@ -1,92 +1,92 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 128" width="840" height="128" role="img" aria-label="Core Tech Stack">
   <title>Core Stack — 14 Core Technologies (View Full 37-Tool Stack)</title>
 
-  <rect x="0.5" y="0.5" width="839" height="127" rx="12" fill="#f7f8fa" stroke="#cfd6e2" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="127" rx="12" fill="#17191c" stroke="#303235" stroke-width="1"/>
 
   <g>
-    <circle cx="10" cy="10" r="1.8" fill="#adb6c4"/>
-    <circle cx="830" cy="10" r="1.8" fill="#adb6c4"/>
-    <circle cx="10" cy="118" r="1.8" fill="#adb6c4"/>
-    <circle cx="830" cy="118" r="1.8" fill="#adb6c4"/>
+    <circle cx="10" cy="10" r="1.8" fill="#3c4048"/>
+    <circle cx="830" cy="10" r="1.8" fill="#3c4048"/>
+    <circle cx="10" cy="118" r="1.8" fill="#3c4048"/>
+    <circle cx="830" cy="118" r="1.8" fill="#3c4048"/>
   </g>
 
   <text x="24" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
-    <tspan fill="#255bfa">&gt; CORE STACK</tspan><tspan fill="#6b7280" font-weight="500"> // 04</tspan>
+    <tspan fill="#72a7ff">&gt; CORE STACK</tspan><tspan fill="#525763" font-weight="500"> // 04</tspan>
   </text>
 
   <g>
-    <rect x="654" y="15" width="162" height="22" rx="11" fill="#eaf1ff" stroke="#bdd4fb" stroke-width="1"/>
-    <text x="735" y="29.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.5" fill="#255bfa">VIEW 37-TOOL STACK ↗</text>
+    <rect x="654" y="15" width="162" height="22" rx="11" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <text x="735" y="29.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.5" fill="#72a7ff">VIEW 37-TOOL STACK ↗</text>
   </g>
 
   <g>
-    <rect x="24" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="24" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="34" y="57" width="8" height="8" fill="#f1e05a" shape-rendering="crispEdges"/>
-    <text x="49" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">JavaScript</text>
+    <text x="49" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">JavaScript</text>
   </g>
   <g>
-    <rect x="138" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="138" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="148" y="57" width="8" height="8" fill="#3178c6" shape-rendering="crispEdges"/>
-    <text x="163" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">TypeScript</text>
+    <text x="163" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">TypeScript</text>
   </g>
   <g>
-    <rect x="252" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="252" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="262" y="57" width="8" height="8" fill="#61dafb" shape-rendering="crispEdges"/>
-    <text x="277" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">React</text>
+    <text x="277" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">React</text>
   </g>
   <g>
-    <rect x="366" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="366" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="376" y="57" width="8" height="8" fill="#8892bf" shape-rendering="crispEdges"/>
-    <text x="391" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">PHP</text>
+    <text x="391" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">PHP</text>
   </g>
   <g>
-    <rect x="480" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="480" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="490" y="57" width="8" height="8" fill="#ff2d20" shape-rendering="crispEdges"/>
-    <text x="505" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Laravel</text>
+    <text x="505" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Laravel</text>
   </g>
   <g>
-    <rect x="594" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="594" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="604" y="57" width="8" height="8" fill="#a97bff" shape-rendering="crispEdges"/>
-    <text x="619" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Kotlin</text>
+    <text x="619" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Kotlin</text>
   </g>
   <g>
-    <rect x="708" y="46" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="708" y="46" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="718" y="57" width="8" height="8" fill="#54c5f8" shape-rendering="crispEdges"/>
-    <text x="733" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Flutter</text>
+    <text x="733" y="65" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Flutter</text>
   </g>
   <g>
-    <rect x="24" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="24" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="34" y="95" width="8" height="8" fill="#e76f00" shape-rendering="crispEdges"/>
-    <text x="49" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Java</text>
+    <text x="49" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Java</text>
   </g>
   <g>
-    <rect x="138" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="138" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="148" y="95" width="8" height="8" fill="#4479a1" shape-rendering="crispEdges"/>
-    <text x="163" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">MySQL</text>
+    <text x="163" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">MySQL</text>
   </g>
   <g>
-    <rect x="252" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="252" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="262" y="95" width="8" height="8" fill="#38bdf8" shape-rendering="crispEdges"/>
-    <text x="277" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Tailwind</text>
+    <text x="277" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Tailwind</text>
   </g>
   <g>
-    <rect x="366" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="366" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="376" y="95" width="8" height="8" fill="#9b72ff" shape-rendering="crispEdges"/>
-    <text x="391" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Vite</text>
+    <text x="391" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Vite</text>
   </g>
   <g>
-    <rect x="480" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="480" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="490" y="95" width="8" height="8" fill="#2496ed" shape-rendering="crispEdges"/>
-    <text x="505" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Docker</text>
+    <text x="505" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Docker</text>
   </g>
   <g>
-    <rect x="594" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="594" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="604" y="95" width="8" height="8" fill="#ff9900" shape-rendering="crispEdges"/>
-    <text x="619" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">AWS</text>
+    <text x="619" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">AWS</text>
   </g>
   <g>
-    <rect x="708" y="84" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="708" y="84" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <rect x="718" y="95" width="8" height="8" fill="#f24e1e" shape-rendering="crispEdges"/>
-    <text x="733" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1e293b">Figma</text>
+    <text x="733" y="103" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cfd4dc">Figma</text>
   </g>
 </svg>

@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://my-project-portfolio-keij.vercel.app/" target="_blank"><img src="./assets/hero-room.svg" alt="keij. — Sunlit day pixel-art coding workspace" width="100%" /></a><br>
+  <a href="https://my-project-portfolio-keij.vercel.app/" target="_blank"><img src="./assets/hero-room.svg" alt="keij. — Cozy night pixel-art coding workspace" width="100%" /></a><br>
   <a href="https://my-project-portfolio-keij.vercel.app/#about" target="_blank"><img src="./assets/about-card.svg" alt="About King James De Matta — keij." width="100%" /></a><br>
   <a href="https://github.com/solikeij" target="_blank"><img src="./assets/stats-bar.svg" alt="192 Contributions, 15 Repositories, 8 Shipped Apps, 4D Best Streak" width="100%" /></a><br>
   <a href="https://github.com/solikeij/PennyLedger" target="_blank"><img src="./assets/card-pennyledger.svg" alt="PennyLedger — Personal budget &amp; expense tracker" width="49.4%" /></a> <a href="https://github.com/solikeij/student-records-crud" target="_blank"><img src="./assets/card-student-records.svg" alt="Student Records CRUD — Academic enrollment portal" width="49.4%" /></a><br>

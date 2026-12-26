@@ -7,59 +7,59 @@
   </defs>
 
   <!-- Card Background & Border -->
-  <rect x="0.5" y="0.5" width="839" height="161" rx="12" fill="#f7f8fa" stroke="#cfd6e2" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="161" rx="12" fill="#17191c" stroke="#303235" stroke-width="1"/>
 
   <!-- Hardware Corner Screw Dots -->
   <g>
-    <circle cx="12" cy="12" r="1.8" fill="#adb6c4"/>
-    <circle cx="828" cy="12" r="1.8" fill="#adb6c4"/>
-    <circle cx="12" cy="150" r="1.8" fill="#adb6c4"/>
-    <circle cx="828" cy="150" r="1.8" fill="#adb6c4"/>
+    <circle cx="12" cy="12" r="1.8" fill="#3c4048"/>
+    <circle cx="828" cy="12" r="1.8" fill="#3c4048"/>
+    <circle cx="12" cy="150" r="1.8" fill="#3c4048"/>
+    <circle cx="828" cy="150" r="1.8" fill="#3c4048"/>
   </g>
 
   <!-- Top Row: Eyebrow + Right-Aligned Theme Pill -->
   <text x="28" y="33" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
-    <tspan fill="#255bfa">&gt; ABOUT</tspan><tspan fill="#6b7280" font-weight="500"> // 02</tspan>
+    <tspan fill="#72a7ff">&gt; ABOUT</tspan><tspan fill="#525763" font-weight="500"> // 02</tspan>
   </text>
 
   <g>
-    <rect x="568" y="18" width="116" height="22" rx="11" fill="#eaf1ff" stroke="#bdd4fb" stroke-width="1"/>
-    <text x="626" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.7">
-      <tspan fill="#255bfa">☀</tspan><tspan fill="#1e293b"> DAY · PHT</tspan>
+    <rect x="556" y="18" width="128" height="22" rx="11" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <text x="620" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.7">
+      <tspan fill="#72a7ff">☾</tspan><tspan fill="#a4a8b0"> NIGHT · PHT</tspan>
     </text>
   </g>
 
   <!-- Name + keij. Badge -->
-  <text x="28" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#101114" letter-spacing="-0.3">King James De Matta</text>
+  <text x="28" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#f2f3ee" letter-spacing="-0.3">King James De Matta</text>
   <g>
-    <rect x="274" y="47" width="54" height="23" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="274" y="47" width="54" height="23" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
     <text x="301" y="62.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">
-      <tspan fill="#484b50">keij</tspan><tspan fill="#255bfa">.</tspan>
+      <tspan fill="#a4a8b0">keij</tspan><tspan fill="#72a7ff">.</tspan>
     </text>
   </g>
 
   <!-- 2-Line Bio -->
-  <text x="28" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#333a45">
-    <tspan fill="#101114" font-style="italic">&quot;Create, Build and Improve&quot;</tspan> — Third-year BSIT student building full-stack web apps,
+  <text x="28" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#cfd4dc">
+    <tspan fill="#f2f3ee" font-style="italic">&quot;Create, Build and Improve&quot;</tspan> — Third-year BSIT student building full-stack web apps,
   </text>
-  <text x="28" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#333a45">
+  <text x="28" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#cfd4dc">
     backend systems, and Kotlin / Flutter mobile apps, plus UI design, video editing &amp; music.
   </text>
 
   <!-- Subtle Hairline Divider -->
-  <line x1="28" y1="127" x2="684" y2="127" stroke="#dfe4ec" stroke-width="1"/>
+  <line x1="28" y1="127" x2="684" y2="127" stroke="#252830" stroke-width="1"/>
 
   <!-- Bottom Metadata Row -->
-  <text x="28" y="145" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#5a6270">
+  <text x="28" y="145" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#8b919c">
     Philippines  ·  BSIT 3rd Year  ·  @solikeij  ·  15 repositories  ·  8 shipped apps
   </text>
 
   <!-- Right Framed Square Pixel Portrait -->
   <g>
     <!-- Outer viewfinder corner accent ticks -->
-    <path d="M702 33 V21 H714 M810 21 H822 V33 M702 129 V141 H714 M810 141 H822 V129" fill="none" stroke="#255bfa" stroke-width="1.5" opacity="0.9"/>
+    <path d="M702 33 V21 H714 M810 21 H822 V33 M702 129 V141 H714 M810 141 H822 V129" fill="none" stroke="#72a7ff" stroke-width="1.5" opacity="0.9"/>
     <!-- Crisp 2px inner portrait frame -->
-    <rect x="706" y="25" width="112" height="112" rx="5" fill="#eef1f6" stroke="#101114" stroke-width="2"/>
+    <rect x="706" y="25" width="112" height="112" rx="5" fill="#111318" stroke="#f2f3ee" stroke-width="2"/>
     <!-- Embedded base64 pixel-dithered portrait -->
     <image href="data:image/png;base64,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" x="710" y="29" width="104" height="104" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice" image-rendering="pixelated" style="image-rendering:pixelated"/>
   </g>
