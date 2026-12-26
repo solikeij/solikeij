@@ -12,62 +12,62 @@
   </style>
 
   <!-- Card Background & Border -->
-  <rect x="0.5" y="0.5" width="839" height="113" rx="12" fill="#17191c" stroke="#303235" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="113" rx="12" fill="#f7f8fa" stroke="#cfd6e2" stroke-width="1"/>
 
   <!-- Hardware Corner Screw Dots -->
   <g>
-    <circle cx="10" cy="10" r="1.8" fill="#3c4048"/>
-    <circle cx="830" cy="10" r="1.8" fill="#3c4048"/>
-    <circle cx="10" cy="104" r="1.8" fill="#3c4048"/>
-    <circle cx="830" cy="104" r="1.8" fill="#3c4048"/>
+    <circle cx="10" cy="10" r="1.8" fill="#adb6c4"/>
+    <circle cx="830" cy="10" r="1.8" fill="#adb6c4"/>
+    <circle cx="10" cy="104" r="1.8" fill="#adb6c4"/>
+    <circle cx="830" cy="104" r="1.8" fill="#adb6c4"/>
   </g>
 
   <!-- Top Row: Eyebrow + Callout -->
   <text x="24" y="26" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
-    <tspan fill="#72a7ff">&gt; CONNECT</tspan><tspan fill="#525763" font-weight="500"> // 05</tspan>
+    <tspan fill="#255bfa">&gt; CONNECT</tspan><tspan fill="#6b7280" font-weight="500"> // 05</tspan>
   </text>
 
   <text x="816" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.7">
-    <tspan fill="#525763">FIND ME / SAY HELLO </tspan><tspan fill="#72a7ff">✳</tspan>
+    <tspan fill="#6b7280">FIND ME / SAY HELLO </tspan><tspan fill="#255bfa">✳</tspan>
   </text>
 
   <!-- Middle Row: 7 Recessed Social Chips -->
   <g>
-    <rect x="24" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
-    <rect x="30" y="45" width="2.5" height="16" rx="1" fill="#72a7ff" opacity="0.95"/>
+    <rect x="24" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="30" y="45" width="2.5" height="16" rx="1" fill="#255bfa" opacity="0.95"/>
     <g shape-rendering="crispEdges">
-      <rect x="38" y="47" width="12" height="2" fill="#72a7ff"/>
-      <rect x="38" y="49" width="2" height="2" fill="#72a7ff"/>
-      <rect x="42" y="49" width="2" height="2" fill="#72a7ff"/>
-      <rect x="48" y="49" width="2" height="2" fill="#72a7ff"/>
-      <rect x="38" y="51" width="12" height="2" fill="#72a7ff"/>
-      <rect x="38" y="53" width="2" height="2" fill="#72a7ff"/>
-      <rect x="48" y="53" width="2" height="2" fill="#72a7ff"/>
-      <rect x="38" y="55" width="2" height="2" fill="#72a7ff"/>
-      <rect x="48" y="55" width="2" height="2" fill="#72a7ff"/>
-      <rect x="38" y="57" width="12" height="2" fill="#72a7ff"/>
+      <rect x="38" y="47" width="12" height="2" fill="#255bfa"/>
+      <rect x="38" y="49" width="2" height="2" fill="#255bfa"/>
+      <rect x="42" y="49" width="2" height="2" fill="#255bfa"/>
+      <rect x="48" y="49" width="2" height="2" fill="#255bfa"/>
+      <rect x="38" y="51" width="12" height="2" fill="#255bfa"/>
+      <rect x="38" y="53" width="2" height="2" fill="#255bfa"/>
+      <rect x="48" y="53" width="2" height="2" fill="#255bfa"/>
+      <rect x="38" y="55" width="2" height="2" fill="#255bfa"/>
+      <rect x="48" y="55" width="2" height="2" fill="#255bfa"/>
+      <rect x="38" y="57" width="12" height="2" fill="#255bfa"/>
     </g>
-    <text x="56" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">Portfolio</text>
+    <text x="56" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">Portfolio</text>
   </g>
   <g>
-    <rect x="138" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
-    <rect x="144" y="45" width="2.5" height="16" rx="1" fill="#f2f3ee" opacity="0.95"/>
+    <rect x="138" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
+    <rect x="144" y="45" width="2.5" height="16" rx="1" fill="#101114" opacity="0.95"/>
     <g shape-rendering="crispEdges">
-      <rect x="152" y="47" width="2" height="2" fill="#f2f3ee"/>
-      <rect x="162" y="47" width="2" height="2" fill="#f2f3ee"/>
-      <rect x="152" y="49" width="12" height="2" fill="#f2f3ee"/>
-      <rect x="152" y="51" width="2" height="2" fill="#f2f3ee"/>
-      <rect x="156" y="51" width="4" height="2" fill="#f2f3ee"/>
-      <rect x="162" y="51" width="2" height="2" fill="#f2f3ee"/>
-      <rect x="152" y="53" width="12" height="2" fill="#f2f3ee"/>
-      <rect x="154" y="55" width="8" height="2" fill="#f2f3ee"/>
-      <rect x="154" y="57" width="2" height="2" fill="#f2f3ee"/>
-      <rect x="160" y="57" width="2" height="2" fill="#f2f3ee"/>
+      <rect x="152" y="47" width="2" height="2" fill="#101114"/>
+      <rect x="162" y="47" width="2" height="2" fill="#101114"/>
+      <rect x="152" y="49" width="12" height="2" fill="#101114"/>
+      <rect x="152" y="51" width="2" height="2" fill="#101114"/>
+      <rect x="156" y="51" width="4" height="2" fill="#101114"/>
+      <rect x="162" y="51" width="2" height="2" fill="#101114"/>
+      <rect x="152" y="53" width="12" height="2" fill="#101114"/>
+      <rect x="154" y="55" width="8" height="2" fill="#101114"/>
+      <rect x="154" y="57" width="2" height="2" fill="#101114"/>
+      <rect x="160" y="57" width="2" height="2" fill="#101114"/>
     </g>
-    <text x="170" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">GitHub</text>
+    <text x="170" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">GitHub</text>
   </g>
   <g>
-    <rect x="252" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <rect x="252" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
     <rect x="258" y="45" width="2.5" height="16" rx="1" fill="#e4405f" opacity="0.95"/>
     <g shape-rendering="crispEdges">
       <rect x="268" y="47" width="8" height="2" fill="#e4405f"/>
@@ -83,10 +83,10 @@
       <rect x="276" y="55" width="2" height="2" fill="#e4405f"/>
       <rect x="268" y="57" width="8" height="2" fill="#e4405f"/>
     </g>
-    <text x="284" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">Instagram</text>
+    <text x="284" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">Instagram</text>
   </g>
   <g>
-    <rect x="366" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <rect x="366" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
     <rect x="372" y="45" width="2.5" height="16" rx="1" fill="#1877f2" opacity="0.95"/>
     <g shape-rendering="crispEdges">
       <rect x="384" y="47" width="8" height="2" fill="#1877f2"/>
@@ -96,10 +96,10 @@
       <rect x="382" y="55" width="4" height="2" fill="#1877f2"/>
       <rect x="382" y="57" width="4" height="2" fill="#1877f2"/>
     </g>
-    <text x="398" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">Facebook</text>
+    <text x="398" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">Facebook</text>
   </g>
   <g>
-    <rect x="480" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <rect x="480" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
     <rect x="486" y="45" width="2.5" height="16" rx="1" fill="#5865f2" opacity="0.95"/>
     <g shape-rendering="crispEdges">
       <rect x="496" y="47" width="8" height="2" fill="#5865f2"/>
@@ -113,10 +113,10 @@
       <rect x="494" y="57" width="2" height="2" fill="#5865f2"/>
       <rect x="504" y="57" width="2" height="2" fill="#5865f2"/>
     </g>
-    <text x="512" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">Discord</text>
+    <text x="512" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">Discord</text>
   </g>
   <g>
-    <rect x="594" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <rect x="594" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
     <rect x="600" y="45" width="2.5" height="16" rx="1" fill="#1db954" opacity="0.95"/>
     <g shape-rendering="crispEdges">
       <rect x="612" y="47" width="2" height="2" fill="#1db954"/>
@@ -133,10 +133,10 @@
       <rect x="616" y="55" width="2" height="2" fill="#1db954"/>
       <rect x="612" y="57" width="2" height="2" fill="#1db954"/>
     </g>
-    <text x="626" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">Spotify</text>
+    <text x="626" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">Spotify</text>
   </g>
   <g>
-    <rect x="708" y="38" width="108" height="30" rx="6" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <rect x="708" y="38" width="108" height="30" rx="6" fill="#eef1f6" stroke="#cfd6e2" stroke-width="1"/>
     <rect x="714" y="45" width="2.5" height="16" rx="1" fill="#ea4335" opacity="0.95"/>
     <g shape-rendering="crispEdges">
       <rect x="722" y="47" width="12" height="2" fill="#ea4335"/>
@@ -151,17 +151,17 @@
       <rect x="732" y="55" width="2" height="2" fill="#ea4335"/>
       <rect x="722" y="57" width="12" height="2" fill="#ea4335"/>
     </g>
-    <text x="740" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#cfd4dc">Email</text>
+    <text x="740" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1e293b">Email</text>
   </g>
 
   <!-- Hairline Divider -->
-  <line x1="24" y1="80" x2="816" y2="80" stroke="#252830" stroke-width="1"/>
+  <line x1="24" y1="80" x2="816" y2="80" stroke="#dfe4ec" stroke-width="1"/>
 
   <!-- Bottom Row: Status LED + Transmission Footer -->
-  <rect class="status-led" x="24" y="91" width="7" height="7" fill="#72a7ff" shape-rendering="crispEdges"/>
-  <text x="38" y="99" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#f2f3ee">FEARFULLY AND WONDERFULLY MADE.</text>
+  <rect class="status-led" x="24" y="91" width="7" height="7" fill="#255bfa" shape-rendering="crispEdges"/>
+  <text x="38" y="99" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#101114">FEARFULLY AND WONDERFULLY MADE.</text>
 
   <text x="816" y="99" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6">
-    <tspan fill="#8b919c">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="#72a7ff" font-weight="700">✳</tspan>
+    <tspan fill="#5a6270">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="#255bfa" font-weight="700">✳</tspan>
   </text>
 </svg>
