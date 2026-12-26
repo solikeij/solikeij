@@ -302,7 +302,7 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     D: '#2b221e',
   };
 
-  // Night: Sleeping orange tabby cat (20x8 at 4px -> 80x32)
+  // Night: Sleeping orange tabby cat (20x8 at 5px -> 100x40)
   const catNightGrid = [
     '....O...O...........',
     '...OO...OO..........',
@@ -314,23 +314,23 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     '...BBBBBBBBBBBBBB...',
   ];
 
-  // Day: Interactive orange tabby cat sprites (3px scale, paws resting at y=33)
-  // Perched on chair facing RIGHT, leaning forward with front paw outstretched to mouse (24x11 at 3px -> originX=-27 -> -27..+45)
+  // Interactive orange tabby cat sprites (5px scale matching sleeping cat; 11 rows = 55px tall)
+  // Perched on chair facing RIGHT, leaning forward with front paw outstretched to mouse (19x11 at 5px -> originX=-35 -> tip touches mouse at x=492, y=199..209)
   const catReachRight = [
-    '.........O...O..........',
-    '.OO......OI.IO..........',
-    'O..O.....OOSOO..........',
-    'O.......OOOOOEO.........',
-    'O.......OOHOHOO.........',
-    '.O...OOSOOOOOO..........',
-    '..OOSOOOOOOOOO..........',
-    '..OOOOOOOOHHOOOOOOOOOOHI',
-    '..OOOSOOOOHH.SSOOOOOOOHI',
-    '..OOOOO.OO..............',
-    '..SSSSS.SS..............',
+    '.......O...O.......',
+    '.OO....OI.IO.......',
+    'O..O...OOSOO.......',
+    'O.....OOOOOEO......',
+    'O.....OOHOHOO......',
+    '.O..OOSOOOOO.......',
+    '..OOSOOOOOOO.......',
+    '..OOOOOOHHOOO......',
+    '..OOOSOOOHHOOOOOOHI',
+    '..OOOOO.OO.SSOOOOHI',
+    '..SSSSS.SS.........',
   ];
 
-  // Perched on chair (or mat) sitting upright facing RIGHT (16x11 at 3px -> originX=-27 -> -27..+21)
+  // Perched on chair (or mat) sitting upright facing RIGHT (16x11 at 5px -> originX=-35)
   const catSitWatchRight = [
     '......O...O.....',
     '.OO...OI.IO.....',
@@ -345,7 +345,7 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     '..SSSSS.SS......',
   ];
 
-  // Dynamic stretched mid-air leaping pose facing LEFT (18x11 at 3px -> originX=-27)
+  // Dynamic stretched mid-air leaping pose facing LEFT (18x11 at 5px -> originX=-45)
   const catJump = [
     '....O...O.........',
     '....OI.IO.........',
@@ -360,7 +360,7 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     '..............S...',
   ];
 
-  // Low crouched ready-to-pounce pose on floor facing LEFT (16x11 at 3px -> originX=-24)
+  // Low crouched ready-to-pounce/settle pose facing LEFT (16x11 at 5px -> originX=-40)
   const catCrouch = [
     '................',
     '................',
@@ -375,7 +375,7 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     '.SSS......SSSS..',
   ];
 
-  // Strolling 2-frame stride poses facing LEFT (16x11 at 3px -> originX=-24)
+  // Strolling 2-frame stride poses facing LEFT (16x11 at 5px -> 80x55, originX=-40)
   const catWalkFrameA = [
     '.O...O.....OO...',
     '.OI.IO....O..O..',
@@ -598,70 +598,70 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     ? `
     <!-- Right Floor: Empty Cozy Light-Blue Cat Mat (Home Spot) -->
     <g shape-rendering="crispEdges">
-      <rect x="668" y="268" width="104" height="16" fill="#72a7ff"/>
-      <rect x="672" y="270" width="96" height="12" fill="#d7e5fc"/>
+      <rect x="662" y="268" width="116" height="16" fill="#72a7ff"/>
+      <rect x="666" y="270" width="108" height="12" fill="#d7e5fc"/>
     </g>`
     : `
     <!-- Right Floor: Cozy Slate-Blue Cat Mat (Home Spot) -->
     <g shape-rendering="crispEdges">
-      <rect x="668" y="268" width="104" height="16" fill="#0d121e"/>
-      <rect x="672" y="270" width="96" height="12" fill="#1c3462"/>
+      <rect x="662" y="268" width="116" height="16" fill="#0d121e"/>
+      <rect x="666" y="270" width="108" height="12" fill="#1c3462"/>
     </g>`;
 
   const foregroundCat = isDay
     ? `
-    <!-- Foreground: Daytime Interactive Pixel Orange Tabby Cat -->
+    <!-- Foreground: Daytime Interactive Pixel Orange Tabby Cat (5px scale) -->
     <g class="cat-pos">
-      <ellipse class="cat-shadow" cx="0" cy="33" rx="18" ry="3.5" fill="${wood.floorShadow}"/>
+      <ellipse class="cat-shadow" cx="0" cy="55" rx="30" ry="5" fill="${wood.floorShadow}"/>
       <g class="cat-flip">
         <g class="cat-reach" shape-rendering="crispEdges">
-          ${renderPixelGrid(catReachRight, catWalkPalette, -27, 0, 3)}
+          ${renderPixelGrid(catReachRight, catWalkPalette, -35, 0, 5)}
         </g>
         <g class="cat-sit" shape-rendering="crispEdges">
-          ${renderPixelGrid(catSitWatchRight, catWalkPalette, -27, 0, 3)}
+          ${renderPixelGrid(catSitWatchRight, catWalkPalette, -35, 0, 5)}
         </g>
         <g class="cat-jump" shape-rendering="crispEdges">
-          ${renderPixelGrid(catJump, catWalkPalette, -27, 0, 3)}
+          ${renderPixelGrid(catJump, catWalkPalette, -45, 0, 5)}
         </g>
         <g class="cat-crouch" shape-rendering="crispEdges">
-          ${renderPixelGrid(catCrouch, catWalkPalette, -24, 0, 3)}
+          ${renderPixelGrid(catCrouch, catWalkPalette, -40, 0, 5)}
         </g>
         <g class="cat-walk-wrap">
           <g class="cat-frame-a" shape-rendering="crispEdges">
-            ${renderPixelGrid(catWalkFrameA, catWalkPalette, -24, 0, 3)}
+            ${renderPixelGrid(catWalkFrameA, catWalkPalette, -40, 0, 5)}
           </g>
           <g class="cat-frame-b" shape-rendering="crispEdges">
-            ${renderPixelGrid(catWalkFrameB, catWalkPalette, -24, 0, 3)}
+            ${renderPixelGrid(catWalkFrameB, catWalkPalette, -40, 0, 5)}
           </g>
         </g>
       </g>
     </g>`
     : `
-    <!-- Foreground: Nighttime Cozy Strolling & Sleeping Pixel Orange Tabby Cat -->
+    <!-- Foreground: Nighttime Cozy Strolling & Sleeping Pixel Orange Tabby Cat (5px scale) -->
     <g class="night-cat-pos">
-      <ellipse class="night-cat-shadow" cx="0" cy="33" rx="18" ry="3.5" fill="${wood.floorShadow}"/>
+      <ellipse class="night-cat-shadow" cx="0" cy="55" rx="30" ry="5" fill="${wood.floorShadow}"/>
       <g class="night-cat-flip">
         <g class="night-cat-crouch" shape-rendering="crispEdges">
-          ${renderPixelGrid(catCrouch, catWalkPalette, -24, 0, 3)}
+          ${renderPixelGrid(catCrouch, catWalkPalette, -40, 0, 5)}
         </g>
         <g class="night-cat-walk-wrap">
           <g class="night-cat-frame-a" shape-rendering="crispEdges">
-            ${renderPixelGrid(catWalkFrameA, catWalkPalette, -24, 0, 3)}
+            ${renderPixelGrid(catWalkFrameA, catWalkPalette, -40, 0, 5)}
           </g>
           <g class="night-cat-frame-b" shape-rendering="crispEdges">
-            ${renderPixelGrid(catWalkFrameB, catWalkPalette, -24, 0, 3)}
+            ${renderPixelGrid(catWalkFrameB, catWalkPalette, -40, 0, 5)}
           </g>
         </g>
       </g>
     </g>
     <g class="night-cat-sleep-wrap">
       <g class="night-cat-breathe" shape-rendering="crispEdges">
-        ${renderPixelGrid(catNightGrid, catPalette, 680, 242, 4)}
+        ${renderPixelGrid(catNightGrid, catPalette, 670, 236, 5)}
       </g>
     </g>
     <g class="night-zzz-gate">
-      <text class="zzz-1" x="708" y="236" font-family="${MONO}" font-size="10" font-weight="700" fill="#72a7ff">z</text>
-      <text class="zzz-2" x="722" y="226" font-family="${MONO}" font-size="13" font-weight="700" fill="#e8f1ff">Z</text>
+      <text class="zzz-1" x="706" y="228" font-family="${MONO}" font-size="11" font-weight="700" fill="#72a7ff">z</text>
+      <text class="zzz-2" x="722" y="216" font-family="${MONO}" font-size="14" font-weight="700" fill="#e8f1ff">Z</text>
     </g>`;
 
   const titleText = isDay
@@ -719,7 +719,7 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     .zzz-1 { animation: floatZ 3.6s ease-in-out infinite; }
     .zzz-2 { animation: floatZ 3.6s ease-in-out 1.8s infinite; }
     .clock-sec { transform-origin: 760px 52px; animation: tickHand 60s steps(60, end) infinite; }
-    .cat-pos { transform: translate(446px, 181px); animation: catCycle 20s linear infinite; }
+    .cat-pos { transform: translate(432px, 159px); animation: catCycle 20s linear infinite; }
     .cat-flip { transform: scaleX(1); animation: catFlip 20s steps(1, end) infinite; }
     .cat-shadow { opacity: 0; animation: catShadow 20s steps(1, end) infinite; }
     .cat-reach { opacity: 1; animation: catPoseReach 20s steps(1, end) infinite; }
@@ -767,13 +767,13 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       to { transform: rotate(360deg); }
     }
     @keyframes catCycle {
-      0%, 38% { transform: translate(446px, 181px); }
-      41.5% { transform: translate(486px, 172px); }
-      45% { transform: translate(516px, 261px); }
-      62%, 66% { transform: translate(668px, 261px); }
-      85%, 90% { transform: translate(482px, 261px); }
-      93.5% { transform: translate(464px, 162px); }
-      97%, 100% { transform: translate(446px, 181px); }
+      0%, 38% { transform: translate(432px, 159px); }
+      41.5% { transform: translate(480px, 146px); }
+      45% { transform: translate(516px, 241px); }
+      62%, 66% { transform: translate(668px, 241px); }
+      85%, 90% { transform: translate(484px, 241px); }
+      93.5% { transform: translate(460px, 138px); }
+      97%, 100% { transform: translate(432px, 159px); }
     }
     @keyframes catFlip {
       0%, 66%, 100% { transform: scaleX(1); }
@@ -819,7 +819,7 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       isDay
         ? ''
         : `
-    .night-cat-pos { transform: translate(310px, 261px); animation: nightCatPath 24s linear infinite; }
+    .night-cat-pos { transform: translate(310px, 241px); animation: nightCatPath 24s linear infinite; }
     .night-cat-flip { transform: scaleX(-1); animation: nightCatFlip 24s steps(1, end) infinite; }
     .night-cat-shadow { opacity: 0.35; animation: nightCatShadow 24s linear infinite; }
     .night-cat-walk-wrap { opacity: 1; animation: nightCatPoseWalk 24s steps(1, end) infinite; }
@@ -827,16 +827,16 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     .night-cat-frame-a { opacity: 1; animation: catFrameA 0.55s steps(1, end) infinite; }
     .night-cat-frame-b { opacity: 0; transform: translateY(-2px); animation: catFrameB 0.55s steps(1, end) infinite; }
     .night-cat-sleep-wrap { opacity: 0; animation: nightCatPoseSleep 24s steps(1, end) infinite; }
-    .night-cat-breathe { transform-origin: 720px 274px; animation: catBreathe 4s ease-in-out infinite; }
+    .night-cat-breathe { transform-origin: 720px 276px; animation: catBreathe 4s ease-in-out infinite; }
     .night-zzz-gate { opacity: 0; animation: nightZzzGate 24s linear infinite; }
 
     @keyframes nightCatPath {
-      0% { transform: translate(310px, 261px); }
-      22% { transform: translate(696px, 261px); }
-      26% { transform: translate(716px, 246px); }
-      78% { transform: translate(716px, 246px); }
-      82% { transform: translate(696px, 261px); }
-      100% { transform: translate(310px, 261px); }
+      0% { transform: translate(310px, 241px); }
+      22% { transform: translate(696px, 241px); }
+      26% { transform: translate(716px, 223px); }
+      78% { transform: translate(716px, 223px); }
+      82% { transform: translate(696px, 241px); }
+      100% { transform: translate(310px, 241px); }
     }
     @keyframes nightCatFlip {
       0% { transform: scaleX(-1); }
