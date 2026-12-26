@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 126" width="412" height="126" role="img" aria-label="Mobile Apps (6) project card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 126" width="416" height="126" role="img" aria-label="Mobile Apps (6) project card">
   <title>Mobile Apps (6)</title>
 
   <!-- Card Background -->
-  <rect x="0.5" y="0.5" width="411" height="125" rx="12" fill="#17191c" stroke="#303235" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="415" height="125" rx="12" fill="#17191c" stroke="#303235" stroke-width="1"/>
 
   <!-- Corner Screw Dots -->
   <g>
     <circle cx="10" cy="10" r="1.8" fill="#3c4048"/>
-    <circle cx="402" cy="10" r="1.8" fill="#3c4048"/>
+    <circle cx="406" cy="10" r="1.8" fill="#3c4048"/>
     <circle cx="10" cy="116" r="1.8" fill="#3c4048"/>
-    <circle cx="402" cy="116" r="1.8" fill="#3c4048"/>
+    <circle cx="406" cy="116" r="1.8" fill="#3c4048"/>
   </g>
 
   <!-- Recessed Emblem Box (84x84) -->
@@ -106,7 +106,7 @@
   </g>
 
   <!-- Subtle top-right arrow motif -->
-  <text x="390" y="35" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#525763">↘</text>
+  <text x="394" y="35" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#525763">↘</text>
 
   <!-- Title & 2-Line Description -->
   <text x="118" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f2f3ee" letter-spacing="-0.2">Mobile Apps (6)</text>
@@ -118,8 +118,8 @@
 
   <!-- Language Pill -->
   <g>
-    <rect x="262" y="90" width="132" height="21" rx="5" fill="#111318" stroke="#252830" stroke-width="1"/>
-    <circle cx="273" cy="100.5" r="3.2" fill="#a97bff"/>
-    <text x="281" y="104" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#c9ced6">Kotlin · Flutter</text>
+    <rect x="266" y="90" width="132" height="21" rx="5" fill="#111318" stroke="#252830" stroke-width="1"/>
+    <circle cx="277" cy="100.5" r="3.2" fill="#a97bff"/>
+    <text x="285" y="104" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#c9ced6">Kotlin · Flutter</text>
   </g>
 </svg>

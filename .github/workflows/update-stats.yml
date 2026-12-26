@@ -2,8 +2,20 @@ name: Update Profile Telemetry
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 22 * * *' # 06:00 AM PHT -> Day/Light Mode
+    - cron: '0 10 * * *' # 06:00 PM PHT -> Night/Dark Mode
+    - cron: '0 4,16 * * *' # 12:00 PM & 12:00 AM PHT -> telemetry refresh & catch-up
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Theme override (auto uses Asia/Manila time)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - day
+          - night
 
 permissions:
   contents: write
@@ -20,8 +32,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Update profile stats
-        run: node scripts/update-stats.mjs
+      - name: Update profile stats and theme
+        run: node scripts/update-stats.mjs --mode=${{ inputs.mode || 'auto' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit and push changes
@@ -29,7 +41,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/stats-bar.svg assets/about-card.svg assets/card-pennyledger.svg README.md
-            git commit -m "chore: refresh profile telemetry stats"
+            git add assets/hero-room.svg assets/about-card.svg assets/stats-bar.svg assets/card-pennyledger.svg assets/card-student-records.svg assets/card-mobile-apps.svg assets/card-creative-certs.svg README.md
+            git commit -m "chore: refresh profile telemetry and theme"
             git push
           fi
