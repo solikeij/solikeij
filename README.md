@@ -10,6 +10,4 @@
   <a href="https://my-project-portfolio-keij.vercel.app/#about" target="_blank"><img src="./assets/card-connect.svg" alt="Connect — Portfolio, GitHub, Instagram, Facebook, Discord, Spotify, Email" width="100%" /></a>
 </p>
 
-<sub><a href="https://my-project-portfolio-keij.vercel.app/" target="_blank">Portfolio</a> · <a href="https://github.com/solikeij" target="_blank">GitHub</a> · <a href="https://www.instagram.com/solikeij/" target="_blank">Instagram</a> · <a href="https://www.facebook.com/kingjames.dematta" target="_blank">Facebook</a> · <a href="https://discord.com/users/749847105782153256" target="_blank">Discord</a> · <a href="https://open.spotify.com/user/31viiplnpzgup5xnp3ryjijbtqgy" target="_blank">Spotify</a> · <a href="mailto:kingjamesdematta24@gmail.com">Email</a></sub>
-
 </div>
