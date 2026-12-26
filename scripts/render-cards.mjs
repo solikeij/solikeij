@@ -314,7 +314,68 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     '...BBBBBBBBBBBBBB...',
   ];
 
-  // Day: Strolling orange tabby cat (16x11 at 3px -> 48x33, centered horizontally around x=0)
+  // Day: Interactive orange tabby cat sprites (3px scale, paws resting at y=33)
+  // Perched on chair facing RIGHT, leaning forward with front paw outstretched to mouse (24x11 at 3px -> originX=-27 -> -27..+45)
+  const catReachRight = [
+    '.........O...O..........',
+    '.OO......OI.IO..........',
+    'O..O.....OOSOO..........',
+    'O.......OOOOOEO.........',
+    'O.......OOHOHOO.........',
+    '.O...OOSOOOOOO..........',
+    '..OOSOOOOOOOOO..........',
+    '..OOOOOOOOHHOOOOOOOOOOHI',
+    '..OOOSOOOOHH.SSOOOOOOOHI',
+    '..OOOOO.OO..............',
+    '..SSSSS.SS..............',
+  ];
+
+  // Perched on chair (or mat) sitting upright facing RIGHT (16x11 at 3px -> originX=-27 -> -27..+21)
+  const catSitWatchRight = [
+    '......O...O.....',
+    '.OO...OI.IO.....',
+    'O..O..OOSOO.....',
+    'O....OOOOOEO....',
+    'O....OOHOHOO....',
+    '.O..OOSOOOO.....',
+    '..OOSOOOOOO.....',
+    '..OOOOOOHHO.....',
+    '..OOOSOOOHH.....',
+    '..OOOOO.OO......',
+    '..SSSSS.SS......',
+  ];
+
+  // Dynamic stretched mid-air leaping pose facing LEFT (18x11 at 3px -> originX=-27)
+  const catJump = [
+    '....O...O.........',
+    '....OI.IO.........',
+    '....OOSOO.........',
+    '...OEOOEOO......OO',
+    '...OHEHOOO.....OO.',
+    '.OOOOOOOSOOOOOO...',
+    'IO..OOOOOOSOOOO...',
+    '....OHHHHHHHOOO...',
+    '............OOO...',
+    '.............OO...',
+    '..............S...',
+  ];
+
+  // Low crouched ready-to-pounce pose on floor facing LEFT (16x11 at 3px -> originX=-24)
+  const catCrouch = [
+    '................',
+    '................',
+    '..O...O.........',
+    '..OI.IO.........',
+    '.OOOSOO......OO.',
+    'OEOOEOO.......OO',
+    'OHEHOOO.OSOSOO..',
+    '.OHOOOOOOSOOO...',
+    '..OOOOOOSOOOO...',
+    '.OOOHHHHHHHOOO..',
+    '.SSS......SSSS..',
+  ];
+
+  // Strolling 2-frame stride poses facing LEFT (16x11 at 3px -> originX=-24)
   const catWalkFrameA = [
     '.O...O.....OO...',
     '.OI.IO....O..O..',
@@ -557,11 +618,23 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
 
   const dayStrollingCat = isDay
     ? `
-    <!-- Foreground: Daytime Strolling Pixel Orange Tabby Cat -->
-    <g transform="translate(0, 261)">
-      <g class="cat-stroll">
-        <ellipse cx="0" cy="33" rx="18" ry="3.5" fill="${wood.floorShadow}" opacity="0.35"/>
-        <g class="cat-flip">
+    <!-- Foreground: Daytime Interactive Pixel Orange Tabby Cat -->
+    <g class="cat-pos">
+      <ellipse class="cat-shadow" cx="0" cy="33" rx="18" ry="3.5" fill="${wood.floorShadow}"/>
+      <g class="cat-flip">
+        <g class="cat-reach" shape-rendering="crispEdges">
+          ${renderPixelGrid(catReachRight, catWalkPalette, -27, 0, 3)}
+        </g>
+        <g class="cat-sit" shape-rendering="crispEdges">
+          ${renderPixelGrid(catSitWatchRight, catWalkPalette, -27, 0, 3)}
+        </g>
+        <g class="cat-jump" shape-rendering="crispEdges">
+          ${renderPixelGrid(catJump, catWalkPalette, -27, 0, 3)}
+        </g>
+        <g class="cat-crouch" shape-rendering="crispEdges">
+          ${renderPixelGrid(catCrouch, catWalkPalette, -24, 0, 3)}
+        </g>
+        <g class="cat-walk-wrap">
           <g class="cat-frame-a" shape-rendering="crispEdges">
             ${renderPixelGrid(catWalkFrameA, catWalkPalette, -24, 0, 3)}
           </g>
@@ -628,10 +701,17 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     .zzz-1 { animation: floatZ 3.6s ease-in-out infinite; }
     .zzz-2 { animation: floatZ 3.6s ease-in-out 1.8s infinite; }
     .clock-sec { transform-origin: 760px 52px; animation: tickHand 60s steps(60, end) infinite; }
-    .cat-stroll { transform: translateX(668px); animation: catStroll 16s linear infinite; }
-    .cat-flip { transform: scaleX(1); animation: catFlip 16s steps(1, end) infinite; }
+    .cat-pos { transform: translate(446px, 181px); animation: catCycle 20s linear infinite; }
+    .cat-flip { transform: scaleX(1); animation: catFlip 20s steps(1, end) infinite; }
+    .cat-shadow { opacity: 0; animation: catShadow 20s steps(1, end) infinite; }
+    .cat-reach { opacity: 1; animation: catPoseReach 20s steps(1, end) infinite; }
+    .cat-sit { opacity: 0; animation: catPoseSit 20s steps(1, end) infinite; }
+    .cat-jump { opacity: 0; animation: catPoseJump 20s steps(1, end) infinite; }
+    .cat-crouch { opacity: 0; animation: catPoseCrouch 20s steps(1, end) infinite; }
+    .cat-walk-wrap { opacity: 0; animation: catPoseWalk 20s steps(1, end) infinite; }
     .cat-frame-a { opacity: 1; animation: catFrameA 0.45s steps(1, end) infinite; }
     .cat-frame-b { opacity: 0; transform: translateY(-2px); animation: catFrameB 0.45s steps(1, end) infinite; }
+    .desk-mouse { transform: translateX(0px); animation: mouseWiggle 20s ease-in-out infinite; }
 
     @keyframes twinkle {
       0%, 100% { opacity: 1; }
@@ -668,15 +748,42 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
-    @keyframes catStroll {
-      0%, 5% { transform: translateX(668px); }
-      45%, 55% { transform: translateX(204px); }
-      95%, 100% { transform: translateX(668px); }
+    @keyframes catCycle {
+      0%, 38% { transform: translate(446px, 181px); }
+      41.5% { transform: translate(486px, 172px); }
+      45% { transform: translate(516px, 261px); }
+      62%, 66% { transform: translate(668px, 261px); }
+      85%, 90% { transform: translate(482px, 261px); }
+      93.5% { transform: translate(464px, 162px); }
+      97%, 100% { transform: translate(446px, 181px); }
     }
     @keyframes catFlip {
-      0% { transform: scaleX(1); }
-      55% { transform: scaleX(-1); }
-      100% { transform: scaleX(1); }
+      0%, 66%, 100% { transform: scaleX(1); }
+      38% { transform: scaleX(-1); }
+    }
+    @keyframes catShadow {
+      0%, 90%, 100% { opacity: 0; }
+      45% { opacity: 0.35; }
+    }
+    @keyframes catPoseReach {
+      0%, 16%, 31% { opacity: 1; }
+      10%, 25%, 38%, 100% { opacity: 0; }
+    }
+    @keyframes catPoseSit {
+      0%, 16%, 31%, 66% { opacity: 0; }
+      10%, 25%, 62%, 97%, 100% { opacity: 1; }
+    }
+    @keyframes catPoseJump {
+      0%, 45%, 97%, 100% { opacity: 0; }
+      38%, 90% { opacity: 1; }
+    }
+    @keyframes catPoseWalk {
+      0%, 62%, 85%, 100% { opacity: 0; }
+      45%, 66% { opacity: 1; }
+    }
+    @keyframes catPoseCrouch {
+      0%, 90%, 100% { opacity: 0; }
+      85% { opacity: 1; }
     }
     @keyframes catFrameA {
       0%, 49.9% { opacity: 1; }
@@ -686,11 +793,18 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       0%, 49.9% { opacity: 0; }
       50%, 100% { opacity: 1; }
     }
+    @keyframes mouseWiggle {
+      0%, 2%, 8%, 18%, 24%, 33%, 37%, 100% { transform: translateX(0px); }
+      4%, 20%, 34.5% { transform: translateX(4px); }
+      6%, 22%, 36% { transform: translateX(1px); }
+    }
     @media (prefers-reduced-motion: reduce) {
       .star-a, .star-b, .star-c, .sun-rays, .cloud-a, .cloud-b,
       .cursor-blink, .rec-dot, .steam-1, .steam-2,
       .zzz-1, .zzz-2, .clock-sec,
-      .cat-stroll, .cat-flip, .cat-frame-a, .cat-frame-b {
+      .cat-pos, .cat-flip, .cat-shadow,
+      .cat-reach, .cat-sit, .cat-jump, .cat-crouch, .cat-walk-wrap,
+      .cat-frame-a, .cat-frame-b, .desk-mouse {
         animation: none !important;
       }
     }
@@ -885,9 +999,11 @@ ${catSection}
         <rect x="344" y="200" width="134" height="2" fill="${isDay ? '#94a3b8' : '#252830'}"/>
         ${keyRects.join('\n        ')}
         <!-- Mouse -->
-        <rect x="492" y="202" width="14" height="12" fill="${isDay ? '#cbd5e1' : '#17191c'}"/>
-        <rect x="494" y="203" width="10" height="4" fill="${isDay ? '#ffffff' : '#303235'}"/>
-        <rect x="498" y="204" width="2" height="3" fill="${isDay ? '#255bfa' : '#72a7ff'}"/>
+        <g${isDay ? ' class="desk-mouse"' : ''}>
+          <rect x="492" y="202" width="14" height="12" fill="${isDay ? '#cbd5e1' : '#17191c'}"/>
+          <rect x="494" y="203" width="10" height="4" fill="${isDay ? '#ffffff' : '#303235'}"/>
+          <rect x="498" y="204" width="2" height="3" fill="${isDay ? '#255bfa' : '#72a7ff'}"/>
+        </g>
       </g>
 
       <!-- Ergonomic Desk Chair Silhouette (Centered Foreground) -->
@@ -1396,60 +1512,7 @@ function buildStackCardSvg(mode) {
 }
 
 // ============================================================================
-// 6. assets/card-connect-header.svg (840 x 38)
-// ============================================================================
-function buildConnectHeaderSvg(mode) {
-  const W = 840;
-  const H = 38;
-  const isDay = mode === 'day';
-
-  const t = isDay
-    ? {
-        bg: '#f7f8fa',
-        border: '#cfd6e2',
-        screw: '#adb6c4',
-        accent: '#255bfa',
-        muted: '#6b7280',
-      }
-    : {
-        bg: '#17191c',
-        border: '#303235',
-        screw: '#3c4048',
-        accent: '#72a7ff',
-        muted: '#525763',
-      };
-
-  const tinyScrews = [
-    [8, 8],
-    [W - 8, 8],
-    [8, H - 8],
-    [W - 8, H - 8],
-  ]
-    .map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="1.4" fill="${t.screw}"/>`)
-    .join('\n    ');
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Connect section header">
-  <title>Connect — Find Me / Say Hello</title>
-
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
-
-  <g>
-    ${tinyScrews}
-  </g>
-
-  <text x="24" y="23" font-family="${MONO}" font-size="11.5" font-weight="700" letter-spacing="0.8">
-    <tspan fill="${t.accent}">&gt; CONNECT</tspan><tspan fill="${t.muted}" font-weight="500"> // 05</tspan>
-  </text>
-
-  <text x="816" y="23" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="600" letter-spacing="0.7">
-    <tspan fill="${t.muted}">FIND ME / SAY HELLO </tspan><tspan fill="${t.accent}">✳</tspan>
-  </text>
-</svg>
-`;
-}
-
-// ============================================================================
-// 7. Social Button Tiles (114 x 42)
+// 6. assets/card-connect.svg (840 x 114) — Unified Connect + Socials + Footer
 // ============================================================================
 const SOCIAL_ICONS = {
   portfolio: [
@@ -1510,53 +1573,9 @@ const SOCIAL_ICONS = {
   ],
 };
 
-function buildSocialTileSvg(mode, { label, brandColor, iconGrid }) {
-  const W = 114;
-  const H = 42;
-  const isDay = mode === 'day';
-
-  const t = isDay
-    ? {
-        bg: '#f7f8fa',
-        border: '#cfd6e2',
-        screw: '#adb6c4',
-        text: '#101114',
-      }
-    : {
-        bg: '#17191c',
-        border: '#303235',
-        screw: '#3c4048',
-        text: '#f2f3ee',
-      };
-
-  const iconPalette = { '.': null, B: brandColor };
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${escXml(
-    label
-  )}">
-  <title>${escXml(label)}</title>
-
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="9" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
-  <rect x="7" y="13" width="2.5" height="16" rx="1" fill="${brandColor}" opacity="0.9"/>
-  <circle cx="${W - 8}" cy="8" r="1.4" fill="${t.screw}"/>
-
-  <g shape-rendering="crispEdges">
-    ${renderPixelGrid(iconGrid, iconPalette, 17, 15, 2)}
-  </g>
-
-  <text x="36" y="25" font-family="${SANS}" font-size="11.5" font-weight="700" fill="${t.text}">${escXml(
-    label
-  )}</text>
-</svg>
-`;
-}
-
-// ============================================================================
-// 8. assets/card-footer.svg (840 x 42)
-// ============================================================================
-function buildFooterCardSvg(mode) {
+function buildConnectCardSvg(mode) {
   const W = 840;
-  const H = 42;
+  const H = 114;
   const isDay = mode === 'day';
 
   const t = isDay
@@ -1565,29 +1584,57 @@ function buildFooterCardSvg(mode) {
         border: '#cfd6e2',
         screw: '#adb6c4',
         accent: '#255bfa',
+        muted: '#6b7280',
+        footerMuted: '#5a6270',
         text: '#101114',
-        muted: '#5a6270',
+        chipBg: '#eef1f6',
+        chipBorder: '#cfd6e2',
+        chipText: '#1e293b',
+        divider: '#dfe4ec',
       }
     : {
         bg: '#17191c',
         border: '#303235',
         screw: '#3c4048',
         accent: '#72a7ff',
+        muted: '#525763',
+        footerMuted: '#8b919c',
         text: '#f2f3ee',
-        muted: '#8b919c',
+        chipBg: '#111318',
+        chipBorder: '#252830',
+        chipText: '#cfd4dc',
+        divider: '#252830',
       };
 
-  const tinyScrews = [
-    [8, 8],
-    [W - 8, 8],
-    [8, H - 8],
-    [W - 8, H - 8],
-  ]
-    .map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="1.4" fill="${t.screw}"/>`)
-    .join('\n    ');
+  const socials = [
+    { label: 'Portfolio', brandColor: isDay ? '#255bfa' : '#72a7ff', iconGrid: SOCIAL_ICONS.portfolio },
+    { label: 'GitHub', brandColor: isDay ? '#101114' : '#f2f3ee', iconGrid: SOCIAL_ICONS.github },
+    { label: 'Instagram', brandColor: '#e4405f', iconGrid: SOCIAL_ICONS.instagram },
+    { label: 'Facebook', brandColor: '#1877f2', iconGrid: SOCIAL_ICONS.facebook },
+    { label: 'Discord', brandColor: '#5865f2', iconGrid: SOCIAL_ICONS.discord },
+    { label: 'Spotify', brandColor: '#1db954', iconGrid: SOCIAL_ICONS.spotify },
+    { label: 'Email', brandColor: '#ea4335', iconGrid: SOCIAL_ICONS.gmail },
+  ];
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Transmission footer">
-  <title>FEARFULLY AND WONDERFULLY MADE. — FAVORED / 524 · END OF TRANSMISSION</title>
+  const chipsSvg = socials
+    .map((item, idx) => {
+      const cx = 24 + idx * 114;
+      const iconPalette = { '.': null, B: item.brandColor };
+      return `<g>
+    <rect x="${cx}" y="38" width="108" height="30" rx="6" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>
+    <rect x="${cx + 6}" y="45" width="2.5" height="16" rx="1" fill="${item.brandColor}" opacity="0.95"/>
+    <g shape-rendering="crispEdges">
+      ${renderPixelGrid(item.iconGrid, iconPalette, cx + 14, 47, 2)}
+    </g>
+    <text x="${cx + 32}" y="57" font-family="${SANS}" font-size="11.2" font-weight="600" fill="${t.chipText}">${escXml(
+        item.label
+      )}</text>
+  </g>`;
+    })
+    .join('\n  ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Connect and transmission footer">
+  <title>Connect — Portfolio, GitHub, Instagram, Facebook, Discord, Spotify, Email</title>
   <style>
     .status-led { animation: ledPulse 2.6s ease-in-out infinite; }
     @keyframes ledPulse {
@@ -1599,17 +1646,35 @@ function buildFooterCardSvg(mode) {
     }
   </style>
 
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
+  <!-- Card Background & Border -->
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
 
+  <!-- Hardware Corner Screw Dots -->
   <g>
-    ${tinyScrews}
+    ${cornerScrews(W, H, 10, t.screw)}
   </g>
 
-  <rect class="status-led" x="24" y="17" width="8" height="8" fill="${t.accent}" shape-rendering="crispEdges"/>
-  <text x="40" y="25" font-family="${MONO}" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="${t.text}">FEARFULLY AND WONDERFULLY MADE.</text>
+  <!-- Top Row: Eyebrow + Callout -->
+  <text x="24" y="26" font-family="${MONO}" font-size="11.5" font-weight="700" letter-spacing="0.8">
+    <tspan fill="${t.accent}">&gt; CONNECT</tspan><tspan fill="${t.muted}" font-weight="500"> // 05</tspan>
+  </text>
 
-  <text x="816" y="25" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="600" letter-spacing="0.6">
-    <tspan fill="${t.muted}">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="${t.accent}" font-weight="700">✳</tspan>
+  <text x="816" y="26" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="600" letter-spacing="0.7">
+    <tspan fill="${t.muted}">FIND ME / SAY HELLO </tspan><tspan fill="${t.accent}">✳</tspan>
+  </text>
+
+  <!-- Middle Row: 7 Recessed Social Chips -->
+  ${chipsSvg}
+
+  <!-- Hairline Divider -->
+  <line x1="24" y1="80" x2="816" y2="80" stroke="${t.divider}" stroke-width="1"/>
+
+  <!-- Bottom Row: Status LED + Transmission Footer -->
+  <rect class="status-led" x="24" y="91" width="7" height="7" fill="${t.accent}" shape-rendering="crispEdges"/>
+  <text x="38" y="99" font-family="${MONO}" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="${t.text}">FEARFULLY AND WONDERFULLY MADE.</text>
+
+  <text x="816" y="99" text-anchor="end" font-family="${MONO}" font-size="10.2" font-weight="600" letter-spacing="0.6">
+    <tspan fill="${t.footerMuted}">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="${t.accent}" font-weight="700">✳</tspan>
   </text>
 </svg>
 `;
@@ -1628,7 +1693,6 @@ export function renderAllCards({
   clockMinute,
 } = {}) {
   const resolvedMode = mode === 'day' ? 'day' : 'night';
-  const isDay = resolvedMode === 'day';
   const resolvedStats = {
     contributions: stats.contributions ?? 192,
     repositories: stats.repositories ?? 15,
@@ -1687,42 +1751,6 @@ export function renderAllCards({
       emblemGrid: EMBLEM_CREATIVE_CERTS,
     }),
     'assets/card-stack.svg': buildStackCardSvg(resolvedMode),
-    'assets/card-connect-header.svg': buildConnectHeaderSvg(resolvedMode),
-    'assets/btn-portfolio.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'Portfolio',
-      brandColor: isDay ? '#255bfa' : '#72a7ff',
-      iconGrid: SOCIAL_ICONS.portfolio,
-    }),
-    'assets/btn-github.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'GitHub',
-      brandColor: isDay ? '#101114' : '#f2f3ee',
-      iconGrid: SOCIAL_ICONS.github,
-    }),
-    'assets/btn-instagram.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'Instagram',
-      brandColor: '#e4405f',
-      iconGrid: SOCIAL_ICONS.instagram,
-    }),
-    'assets/btn-facebook.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'Facebook',
-      brandColor: '#1877f2',
-      iconGrid: SOCIAL_ICONS.facebook,
-    }),
-    'assets/btn-discord.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'Discord',
-      brandColor: '#5865f2',
-      iconGrid: SOCIAL_ICONS.discord,
-    }),
-    'assets/btn-spotify.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'Spotify',
-      brandColor: '#1db954',
-      iconGrid: SOCIAL_ICONS.spotify,
-    }),
-    'assets/btn-gmail.svg': buildSocialTileSvg(resolvedMode, {
-      label: 'Email',
-      brandColor: '#ea4335',
-      iconGrid: SOCIAL_ICONS.gmail,
-    }),
-    'assets/card-footer.svg': buildFooterCardSvg(resolvedMode),
+    'assets/card-connect.svg': buildConnectCardSvg(resolvedMode),
   };
 }
