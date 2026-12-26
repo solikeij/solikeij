@@ -2,8 +2,6 @@
 
 <p>
   <code>↘ KEIJ.</code> &nbsp;·&nbsp;
-  <code>FAVORED / 524</code> &nbsp;·&nbsp;
-  <code>VOL. 01</code>
 </p>
 
 <p align="center">
