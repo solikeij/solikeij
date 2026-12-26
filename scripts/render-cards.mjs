@@ -602,21 +602,13 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       <rect x="672" y="270" width="96" height="12" fill="#d7e5fc"/>
     </g>`
     : `
-    <!-- Right Floor: Sleeping Orange Pixel Tabby Cat -->
-    <g>
-      <g shape-rendering="crispEdges">
-        <!-- Slate blue cat mat -->
-        <rect x="668" y="268" width="104" height="16" fill="#0d121e"/>
-        <rect x="672" y="270" width="96" height="12" fill="#1c3462"/>
-        <!-- Sleeping Cat -->
-        ${renderPixelGrid(catNightGrid, catPalette, 680, 242, 4)}
-      </g>
-      <!-- Floating z Z -->
-      <text class="zzz-1" x="708" y="236" font-family="${MONO}" font-size="10" font-weight="700" fill="#72a7ff">z</text>
-      <text class="zzz-2" x="722" y="226" font-family="${MONO}" font-size="13" font-weight="700" fill="#e8f1ff">Z</text>
+    <!-- Right Floor: Cozy Slate-Blue Cat Mat (Home Spot) -->
+    <g shape-rendering="crispEdges">
+      <rect x="668" y="268" width="104" height="16" fill="#0d121e"/>
+      <rect x="672" y="270" width="96" height="12" fill="#1c3462"/>
     </g>`;
 
-  const dayStrollingCat = isDay
+  const foregroundCat = isDay
     ? `
     <!-- Foreground: Daytime Interactive Pixel Orange Tabby Cat -->
     <g class="cat-pos">
@@ -644,7 +636,33 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
         </g>
       </g>
     </g>`
-    : '';
+    : `
+    <!-- Foreground: Nighttime Cozy Strolling & Sleeping Pixel Orange Tabby Cat -->
+    <g class="night-cat-pos">
+      <ellipse class="night-cat-shadow" cx="0" cy="33" rx="18" ry="3.5" fill="${wood.floorShadow}"/>
+      <g class="night-cat-flip">
+        <g class="night-cat-crouch" shape-rendering="crispEdges">
+          ${renderPixelGrid(catCrouch, catWalkPalette, -24, 0, 3)}
+        </g>
+        <g class="night-cat-walk-wrap">
+          <g class="night-cat-frame-a" shape-rendering="crispEdges">
+            ${renderPixelGrid(catWalkFrameA, catWalkPalette, -24, 0, 3)}
+          </g>
+          <g class="night-cat-frame-b" shape-rendering="crispEdges">
+            ${renderPixelGrid(catWalkFrameB, catWalkPalette, -24, 0, 3)}
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="night-cat-sleep-wrap">
+      <g class="night-cat-breathe" shape-rendering="crispEdges">
+        ${renderPixelGrid(catNightGrid, catPalette, 680, 242, 4)}
+      </g>
+    </g>
+    <g class="night-zzz-gate">
+      <text class="zzz-1" x="708" y="236" font-family="${MONO}" font-size="10" font-weight="700" fill="#72a7ff">z</text>
+      <text class="zzz-2" x="722" y="226" font-family="${MONO}" font-size="13" font-weight="700" fill="#e8f1ff">Z</text>
+    </g>`;
 
   const titleText = isDay
     ? 'keij. — Sunlit Day Coding Workspace'
@@ -797,6 +815,59 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       0%, 2%, 8%, 18%, 24%, 33%, 37%, 100% { transform: translateX(0px); }
       4%, 20%, 34.5% { transform: translateX(4px); }
       6%, 22%, 36% { transform: translateX(1px); }
+    }${
+      isDay
+        ? ''
+        : `
+    .night-cat-pos { transform: translate(310px, 261px); animation: nightCatPath 24s linear infinite; }
+    .night-cat-flip { transform: scaleX(-1); animation: nightCatFlip 24s steps(1, end) infinite; }
+    .night-cat-shadow { opacity: 0.35; animation: nightCatShadow 24s linear infinite; }
+    .night-cat-walk-wrap { opacity: 1; animation: nightCatPoseWalk 24s steps(1, end) infinite; }
+    .night-cat-crouch { opacity: 0; animation: nightCatPoseCrouch 24s steps(1, end) infinite; }
+    .night-cat-frame-a { opacity: 1; animation: catFrameA 0.55s steps(1, end) infinite; }
+    .night-cat-frame-b { opacity: 0; transform: translateY(-2px); animation: catFrameB 0.55s steps(1, end) infinite; }
+    .night-cat-sleep-wrap { opacity: 0; animation: nightCatPoseSleep 24s steps(1, end) infinite; }
+    .night-cat-breathe { transform-origin: 720px 274px; animation: catBreathe 4s ease-in-out infinite; }
+    .night-zzz-gate { opacity: 0; animation: nightZzzGate 24s linear infinite; }
+
+    @keyframes nightCatPath {
+      0% { transform: translate(310px, 261px); }
+      22% { transform: translate(696px, 261px); }
+      26% { transform: translate(716px, 246px); }
+      78% { transform: translate(716px, 246px); }
+      82% { transform: translate(696px, 261px); }
+      100% { transform: translate(310px, 261px); }
+    }
+    @keyframes nightCatFlip {
+      0% { transform: scaleX(-1); }
+      78%, 100% { transform: scaleX(1); }
+    }
+    @keyframes nightCatShadow {
+      0%, 22% { opacity: 0.35; }
+      26%, 78% { opacity: 0; }
+      82%, 100% { opacity: 0.35; }
+    }
+    @keyframes nightCatPoseWalk {
+      0%, 82%, 100% { opacity: 1; }
+      22% { opacity: 0; }
+    }
+    @keyframes nightCatPoseCrouch {
+      0%, 26%, 82%, 100% { opacity: 0; }
+      22%, 78% { opacity: 1; }
+    }
+    @keyframes nightCatPoseSleep {
+      0%, 78%, 100% { opacity: 0; }
+      26% { opacity: 1; }
+    }
+    @keyframes catBreathe {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(1.04); }
+    }
+    @keyframes nightZzzGate {
+      0%, 28% { opacity: 0; }
+      30%, 74% { opacity: 1; }
+      76%, 100% { opacity: 0; }
+    }`
     }
     @media (prefers-reduced-motion: reduce) {
       .star-a, .star-b, .star-c, .sun-rays, .cloud-a, .cloud-b,
@@ -804,8 +875,22 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       .zzz-1, .zzz-2, .clock-sec,
       .cat-pos, .cat-flip, .cat-shadow,
       .cat-reach, .cat-sit, .cat-jump, .cat-crouch, .cat-walk-wrap,
-      .cat-frame-a, .cat-frame-b, .desk-mouse {
+      .cat-frame-a, .cat-frame-b, .desk-mouse${
+        isDay
+          ? ''
+          : `,
+      .night-cat-pos, .night-cat-flip, .night-cat-shadow,
+      .night-cat-walk-wrap, .night-cat-crouch,
+      .night-cat-frame-a, .night-cat-frame-b,
+      .night-cat-sleep-wrap, .night-cat-breathe, .night-zzz-gate`
+      } {
         animation: none !important;
+      }${
+        isDay
+          ? ''
+          : `
+      .night-cat-pos { display: none !important; }
+      .night-cat-sleep-wrap, .night-zzz-gate { opacity: 1 !important; }`
       }
     }
   </style>
@@ -1025,7 +1110,7 @@ ${catSection}
         <rect x="444" y="295" width="6" height="5" fill="${isDay ? '#475569' : '#303235'}"/>
       </g>
     </g>
-${dayStrollingCat}
+${foregroundCat}
   </g>
 
   <!-- Card Border -->
