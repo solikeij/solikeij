@@ -4,11 +4,9 @@ import { fileURLToPath } from 'node:url';
 import { formatCount, renderAllCards } from './render-cards.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const headers = {
-  Accept: 'application/vnd.github+json',
+const baseHeaders = {
   'User-Agent': 'solikeij-readme-updater',
 };
-if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
 function resolveThemeMode() {
   const arg = process.argv.slice(2).find((a) => a.startsWith('--mode='));
@@ -32,7 +30,14 @@ function resolveThemeMode() {
 }
 
 async function fetchText(url, customHeaders = {}) {
-  const response = await fetch(url, { headers: { ...headers, ...customHeaders } });
+  const reqHeaders = { ...baseHeaders, ...customHeaders };
+  if (new URL(url).hostname === 'api.github.com') {
+    reqHeaders.Accept = reqHeaders.Accept || 'application/vnd.github+json';
+    if (process.env.GITHUB_TOKEN) {
+      reqHeaders.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+    }
+  }
+  const response = await fetch(url, { headers: reqHeaders });
   if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
   return response.text();
 }
@@ -125,8 +130,10 @@ async function writeIfChanged(relativePath, after, changed) {
   } catch (err) {
     if (err.code !== 'ENOENT') throw err;
   }
-  if (after !== before) {
-    await writeFile(filePath, after, 'utf8');
+  const normBefore = before === null ? null : before.replaceAll('\r\n', '\n');
+  const normAfter = after.replaceAll('\r\n', '\n');
+  if (normAfter !== normBefore) {
+    await writeFile(filePath, normAfter, 'utf8');
     changed.push(relativePath);
   }
 }

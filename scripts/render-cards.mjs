@@ -1124,66 +1124,38 @@ ${foregroundCat}
 // ============================================================================
 // 2. assets/about-card.svg (840 x 162)
 // ============================================================================
-function buildAboutCardSvg(mode, avatarBase64, { repositories, apps }) {
+function buildAboutCardSvg(bannerMode, avatarBase64, { repositories, apps }) {
   const W = 840;
   const H = 162;
-  const isDay = mode === 'day';
+  const isDay = bannerMode === 'day';
 
-  const t = isDay
-    ? {
-        bg: '#f7f8fa',
-        border: '#cfd6e2',
-        screw: '#adb6c4',
-        eyebrow: '#255bfa',
-        eyebrowNum: '#6b7280',
-        pillBg: '#eaf1ff',
-        pillBorder: '#bdd4fb',
-        pillIcon: '☀',
-        pillIconColor: '#255bfa',
-        pillLabel: ' DAY · PHT',
-        pillText: '#1e293b',
-        pillX: 568,
-        pillW: 116,
-        name: '#101114',
-        badgeBg: '#eef1f6',
-        badgeBorder: '#cfd6e2',
-        badgeKeij: '#484b50',
-        badgeDot: '#255bfa',
-        quote: '#101114',
-        bio: '#333a45',
-        divider: '#dfe4ec',
-        meta: '#5a6270',
-        bracket: '#255bfa',
-        avatarBg: '#eef1f6',
-        avatarStroke: '#101114',
-      }
-    : {
-        bg: '#17191c',
-        border: '#303235',
-        screw: '#3c4048',
-        eyebrow: '#72a7ff',
-        eyebrowNum: '#525763',
-        pillBg: '#111318',
-        pillBorder: '#252830',
-        pillIcon: '☾',
-        pillIconColor: '#72a7ff',
-        pillLabel: ' NIGHT · PHT',
-        pillText: '#a4a8b0',
-        pillX: 556,
-        pillW: 128,
-        name: '#f2f3ee',
-        badgeBg: '#111318',
-        badgeBorder: '#252830',
-        badgeKeij: '#a4a8b0',
-        badgeDot: '#72a7ff',
-        quote: '#f2f3ee',
-        bio: '#cfd4dc',
-        divider: '#252830',
-        meta: '#8b919c',
-        bracket: '#72a7ff',
-        avatarBg: '#111318',
-        avatarStroke: '#f2f3ee',
-      };
+  const t = {
+    bg: '#17191c',
+    border: '#303235',
+    screw: '#3c4048',
+    eyebrow: '#72a7ff',
+    eyebrowNum: '#525763',
+    pillBg: '#111318',
+    pillBorder: '#252830',
+    pillIcon: isDay ? '☀' : '☾',
+    pillIconColor: isDay ? '#ffd166' : '#72a7ff',
+    pillLabel: isDay ? ' DAY · PHT' : ' NIGHT · PHT',
+    pillText: '#a4a8b0',
+    pillX: isDay ? 568 : 556,
+    pillW: isDay ? 116 : 128,
+    name: '#f2f3ee',
+    badgeBg: '#111318',
+    badgeBorder: '#252830',
+    badgeKeij: '#a4a8b0',
+    badgeDot: '#72a7ff',
+    quote: '#f2f3ee',
+    bio: '#cfd4dc',
+    divider: '#252830',
+    meta: '#8b919c',
+    bracket: '#72a7ff',
+    avatarBg: '#111318',
+    avatarStroke: '#f2f3ee',
+  };
 
   const pillCx = t.pillX + t.pillW / 2;
 
@@ -1794,8 +1766,8 @@ export function renderAllCards({
   return {
     'assets/hero-room.svg': buildHeroRoomSvg(resolvedMode, clockHour, clockMinute),
     'assets/about-card.svg': buildAboutCardSvg(resolvedMode, avatarBase64, resolvedStats),
-    'assets/stats-bar.svg': buildStatsBarSvg(resolvedMode, resolvedStats),
-    'assets/card-pennyledger.svg': buildProjectCardSvg(resolvedMode, {
+    'assets/stats-bar.svg': buildStatsBarSvg('night', resolvedStats),
+    'assets/card-pennyledger.svg': buildProjectCardSvg('night', {
       title: 'PennyLedger',
       desc1: 'Personal budget & expense tracker for wallets,',
       desc2: 'category limits, savings goals & reports.',
@@ -1805,7 +1777,7 @@ export function renderAllCards({
       langDotColor: '#f1e05a',
       emblemGrid: EMBLEM_PENNYLEDGER,
     }),
-    'assets/card-student-records.svg': buildProjectCardSvg(resolvedMode, {
+    'assets/card-student-records.svg': buildProjectCardSvg('night', {
       title: 'Student Records CRUD',
       desc1: 'Academic enrollment portal with search, course',
       desc2: 'filters & real-time year-level analytics.',
@@ -1815,7 +1787,7 @@ export function renderAllCards({
       langDotColor: '#8892bf',
       emblemGrid: EMBLEM_STUDENT_RECORDS,
     }),
-    'assets/card-mobile-apps.svg': buildProjectCardSvg(resolvedMode, {
+    'assets/card-mobile-apps.svg': buildProjectCardSvg('night', {
       title: 'Mobile Apps (6)',
       desc1: 'Where Did I Put It?, Campus Library, TaskNote,',
       desc2: 'MiniMart & Flutter dark-UI builds.',
@@ -1825,7 +1797,7 @@ export function renderAllCards({
       langDotColor: '#a97bff',
       emblemGrid: EMBLEM_MOBILE_APPS,
     }),
-    'assets/card-creative-certs.svg': buildProjectCardSvg(resolvedMode, {
+    'assets/card-creative-certs.svg': buildProjectCardSvg('night', {
       title: 'Videos & AWS Certs',
       desc1: 'Cinematic video editing showcase & AWS cloud',
       desc2: 'credentials (Amazon EC2, Skill Builder).',
@@ -1835,7 +1807,7 @@ export function renderAllCards({
       langDotColor: '#ff9900',
       emblemGrid: EMBLEM_CREATIVE_CERTS,
     }),
-    'assets/card-stack.svg': buildStackCardSvg(resolvedMode),
-    'assets/card-connect.svg': buildConnectCardSvg(resolvedMode),
+    'assets/card-stack.svg': buildStackCardSvg('night'),
+    'assets/card-connect.svg': buildConnectCardSvg('night'),
   };
 }
