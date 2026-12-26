@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 38" width="840" height="38" role="img" aria-label="Connect section header">
+  <title>Connect — Find Me / Say Hello</title>
+
+  <rect x="0.5" y="0.5" width="839" height="37" rx="10" fill="#17191c" stroke="#303235" stroke-width="1"/>
+
+  <g>
+    <circle cx="8" cy="8" r="1.4" fill="#3c4048"/>
+    <circle cx="832" cy="8" r="1.4" fill="#3c4048"/>
+    <circle cx="8" cy="30" r="1.4" fill="#3c4048"/>
+    <circle cx="832" cy="30" r="1.4" fill="#3c4048"/>
+  </g>
+
+  <text x="24" y="23" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
+    <tspan fill="#72a7ff">&gt; CONNECT</tspan><tspan fill="#525763" font-weight="500"> // 05</tspan>
+  </text>
+
+  <text x="816" y="23" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.7">
+    <tspan fill="#525763">FIND ME / SAY HELLO </tspan><tspan fill="#72a7ff">✳</tspan>
+  </text>
+</svg>

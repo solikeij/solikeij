@@ -314,19 +314,43 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     '...BBBBBBBBBBBBBB...',
   ];
 
-  // Day: Awake cozy sunlit orange tabby cat lounging with bright open eyes (20x10 at 4px -> 80x40)
-  const catDayGrid = [
-    '...O.....O..........',
-    '..OHO...OHO.........',
-    '..OOOOOOOOO.........',
-    '.OHOEOOOEOHO........',
-    '.OOWEOOOWEOOO.......',
-    '.OOOOOPOOOOOBOO.....',
-    '..OHOOOOOOOOBOOOB...',
-    '..OOOOOOOOOOOOOBOO..',
-    '...OOOOOOHOOOOOBO...',
-    '....BBBBBBBBBBBB....',
+  // Day: Strolling orange tabby cat (16x11 at 3px -> 48x33, centered horizontally around x=0)
+  const catWalkFrameA = [
+    '.O...O.....OO...',
+    '.OI.IO....O..O..',
+    '.OOSOO.......O..',
+    'OEOOEOO......O..',
+    'OHEHOOO.OSOSOO..',
+    '.OHOOOOOOSOOO...',
+    '..OOOOOOSOOOO...',
+    '...OHHHHHHHO....',
+    '...OO.....OO....',
+    '..OO.......OO...',
+    '..S.........S...',
   ];
+
+  const catWalkFrameB = [
+    '.O...O......OO..',
+    '.OI.IO.......OO.',
+    '.OOSOO........O.',
+    'OEOOEOO......OO.',
+    'OHEHOOO.OSOSOO..',
+    '.OHOOOOOOSOOO...',
+    '..OOOOOOSOOOO...',
+    '...OHHHHHHHO....',
+    '....OO...OO.....',
+    '.....OO.OO......',
+    '.....S...S......',
+  ];
+
+  const catWalkPalette = {
+    '.': null,
+    O: '#e08a3c',
+    H: '#f4a950',
+    S: '#b86524',
+    E: '#17191c',
+    I: '#ffd5a8',
+  };
 
   const catPalette = {
     '.': null,
@@ -511,13 +535,10 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
 
   const catSection = isDay
     ? `
-    <!-- Right Floor: Awake Cozy Sunlit Orange Pixel Tabby Cat -->
+    <!-- Right Floor: Empty Cozy Light-Blue Cat Mat (Home Spot) -->
     <g shape-rendering="crispEdges">
-      <!-- Soft light-blue mat with #72a7ff trim -->
       <rect x="668" y="268" width="104" height="16" fill="#72a7ff"/>
       <rect x="672" y="270" width="96" height="12" fill="#d7e5fc"/>
-      <!-- Awake Cat -->
-      ${renderPixelGrid(catDayGrid, catPalette, 680, 234, 4)}
     </g>`
     : `
     <!-- Right Floor: Sleeping Orange Pixel Tabby Cat -->
@@ -533,6 +554,24 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       <text class="zzz-1" x="708" y="236" font-family="${MONO}" font-size="10" font-weight="700" fill="#72a7ff">z</text>
       <text class="zzz-2" x="722" y="226" font-family="${MONO}" font-size="13" font-weight="700" fill="#e8f1ff">Z</text>
     </g>`;
+
+  const dayStrollingCat = isDay
+    ? `
+    <!-- Foreground: Daytime Strolling Pixel Orange Tabby Cat -->
+    <g transform="translate(0, 261)">
+      <g class="cat-stroll">
+        <ellipse cx="0" cy="33" rx="18" ry="3.5" fill="${wood.floorShadow}" opacity="0.35"/>
+        <g class="cat-flip">
+          <g class="cat-frame-a" shape-rendering="crispEdges">
+            ${renderPixelGrid(catWalkFrameA, catWalkPalette, -24, 0, 3)}
+          </g>
+          <g class="cat-frame-b" shape-rendering="crispEdges">
+            ${renderPixelGrid(catWalkFrameB, catWalkPalette, -24, 0, 3)}
+          </g>
+        </g>
+      </g>
+    </g>`
+    : '';
 
   const titleText = isDay
     ? 'keij. — Sunlit Day Coding Workspace'
@@ -589,6 +628,10 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
     .zzz-1 { animation: floatZ 3.6s ease-in-out infinite; }
     .zzz-2 { animation: floatZ 3.6s ease-in-out 1.8s infinite; }
     .clock-sec { transform-origin: 760px 52px; animation: tickHand 60s steps(60, end) infinite; }
+    .cat-stroll { transform: translateX(668px); animation: catStroll 16s linear infinite; }
+    .cat-flip { transform: scaleX(1); animation: catFlip 16s steps(1, end) infinite; }
+    .cat-frame-a { opacity: 1; animation: catFrameA 0.45s steps(1, end) infinite; }
+    .cat-frame-b { opacity: 0; transform: translateY(-2px); animation: catFrameB 0.45s steps(1, end) infinite; }
 
     @keyframes twinkle {
       0%, 100% { opacity: 1; }
@@ -625,10 +668,29 @@ function buildHeroRoomSvg(mode, clockHour, clockMinute) {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
+    @keyframes catStroll {
+      0%, 5% { transform: translateX(668px); }
+      45%, 55% { transform: translateX(204px); }
+      95%, 100% { transform: translateX(668px); }
+    }
+    @keyframes catFlip {
+      0% { transform: scaleX(1); }
+      55% { transform: scaleX(-1); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes catFrameA {
+      0%, 49.9% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes catFrameB {
+      0%, 49.9% { opacity: 0; }
+      50%, 100% { opacity: 1; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .star-a, .star-b, .star-c, .sun-rays, .cloud-a, .cloud-b,
       .cursor-blink, .rec-dot, .steam-1, .steam-2,
-      .zzz-1, .zzz-2, .clock-sec {
+      .zzz-1, .zzz-2, .clock-sec,
+      .cat-stroll, .cat-flip, .cat-frame-a, .cat-frame-b {
         animation: none !important;
       }
     }
@@ -847,6 +909,7 @@ ${catSection}
         <rect x="444" y="295" width="6" height="5" fill="${isDay ? '#475569' : '#303235'}"/>
       </g>
     </g>
+${dayStrollingCat}
   </g>
 
   <!-- Card Border -->
@@ -1238,8 +1301,322 @@ const EMBLEM_CREATIVE_CERTS = [
   '...0000000000...',
 ];
 
+// ============================================================================
+// 5. assets/card-stack.svg (840 x 128)
+// ============================================================================
+const CORE_STACK_ROWS = [
+  [
+    { name: 'JavaScript', color: '#f1e05a' },
+    { name: 'TypeScript', color: '#3178c6' },
+    { name: 'React', color: '#61dafb' },
+    { name: 'PHP', color: '#8892bf' },
+    { name: 'Laravel', color: '#ff2d20' },
+    { name: 'Kotlin', color: '#a97bff' },
+    { name: 'Flutter', color: '#54c5f8' },
+  ],
+  [
+    { name: 'Java', color: '#e76f00' },
+    { name: 'MySQL', color: '#4479a1' },
+    { name: 'Tailwind', color: '#38bdf8' },
+    { name: 'Vite', color: '#9b72ff' },
+    { name: 'Docker', color: '#2496ed' },
+    { name: 'AWS', color: '#ff9900' },
+    { name: 'Figma', color: '#f24e1e' },
+  ],
+];
+
+function buildStackCardSvg(mode) {
+  const W = 840;
+  const H = 128;
+  const isDay = mode === 'day';
+
+  const t = isDay
+    ? {
+        bg: '#f7f8fa',
+        border: '#cfd6e2',
+        screw: '#adb6c4',
+        eyebrow: '#255bfa',
+        eyebrowNum: '#6b7280',
+        pillBg: '#eaf1ff',
+        pillBorder: '#bdd4fb',
+        pillText: '#255bfa',
+        chipBg: '#eef1f6',
+        chipBorder: '#cfd6e2',
+        chipText: '#1e293b',
+      }
+    : {
+        bg: '#17191c',
+        border: '#303235',
+        screw: '#3c4048',
+        eyebrow: '#72a7ff',
+        eyebrowNum: '#525763',
+        pillBg: '#111318',
+        pillBorder: '#252830',
+        pillText: '#72a7ff',
+        chipBg: '#111318',
+        chipBorder: '#252830',
+        chipText: '#cfd4dc',
+      };
+
+  const chipsSvg = CORE_STACK_ROWS.flatMap((row, rIdx) => {
+    const cy = rIdx === 0 ? 46 : 84;
+    return row.map((item, cIdx) => {
+      const cx = 24 + cIdx * 114;
+      return `<g>
+    <rect x="${cx}" y="${cy}" width="108" height="30" rx="6" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>
+    <rect x="${cx + 10}" y="${cy + 11}" width="8" height="8" fill="${item.color}" shape-rendering="crispEdges"/>
+    <text x="${cx + 25}" y="${cy + 19}" font-family="${MONO}" font-size="10.8" font-weight="600" fill="${t.chipText}">${escXml(
+        item.name
+      )}</text>
+  </g>`;
+    });
+  }).join('\n  ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Core Tech Stack">
+  <title>Core Stack — 14 Core Technologies (View Full 37-Tool Stack)</title>
+
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
+
+  <g>
+    ${cornerScrews(W, H, 10, t.screw)}
+  </g>
+
+  <text x="24" y="30" font-family="${MONO}" font-size="11.5" font-weight="700" letter-spacing="0.8">
+    <tspan fill="${t.eyebrow}">&gt; CORE STACK</tspan><tspan fill="${t.eyebrowNum}" font-weight="500"> // 04</tspan>
+  </text>
+
+  <g>
+    <rect x="654" y="15" width="162" height="22" rx="11" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
+    <text x="735" y="29.5" text-anchor="middle" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="0.5" fill="${t.pillText}">VIEW 37-TOOL STACK ↗</text>
+  </g>
+
+  ${chipsSvg}
+</svg>
+`;
+}
+
+// ============================================================================
+// 6. assets/card-connect-header.svg (840 x 38)
+// ============================================================================
+function buildConnectHeaderSvg(mode) {
+  const W = 840;
+  const H = 38;
+  const isDay = mode === 'day';
+
+  const t = isDay
+    ? {
+        bg: '#f7f8fa',
+        border: '#cfd6e2',
+        screw: '#adb6c4',
+        accent: '#255bfa',
+        muted: '#6b7280',
+      }
+    : {
+        bg: '#17191c',
+        border: '#303235',
+        screw: '#3c4048',
+        accent: '#72a7ff',
+        muted: '#525763',
+      };
+
+  const tinyScrews = [
+    [8, 8],
+    [W - 8, 8],
+    [8, H - 8],
+    [W - 8, H - 8],
+  ]
+    .map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="1.4" fill="${t.screw}"/>`)
+    .join('\n    ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Connect section header">
+  <title>Connect — Find Me / Say Hello</title>
+
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
+
+  <g>
+    ${tinyScrews}
+  </g>
+
+  <text x="24" y="23" font-family="${MONO}" font-size="11.5" font-weight="700" letter-spacing="0.8">
+    <tspan fill="${t.accent}">&gt; CONNECT</tspan><tspan fill="${t.muted}" font-weight="500"> // 05</tspan>
+  </text>
+
+  <text x="816" y="23" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="600" letter-spacing="0.7">
+    <tspan fill="${t.muted}">FIND ME / SAY HELLO </tspan><tspan fill="${t.accent}">✳</tspan>
+  </text>
+</svg>
+`;
+}
+
+// ============================================================================
+// 7. Social Button Tiles (114 x 42)
+// ============================================================================
+const SOCIAL_ICONS = {
+  portfolio: [
+    'BBBBBB',
+    'B.B..B',
+    'BBBBBB',
+    'B....B',
+    'B....B',
+    'BBBBBB',
+  ],
+  github: [
+    'B....B',
+    'BBBBBB',
+    'B.BB.B',
+    'BBBBBB',
+    '.BBBB.',
+    '.B..B.',
+  ],
+  instagram: [
+    '.BBBB.',
+    'B...BB',
+    'B.BB.B',
+    'B.BB.B',
+    'B....B',
+    '.BBBB.',
+  ],
+  facebook: [
+    '..BBBB',
+    '.BB...',
+    'BBBBBB',
+    '.BB...',
+    '.BB...',
+    '.BB...',
+  ],
+  discord: [
+    '.BBBB.',
+    'BBBBBB',
+    'B.BB.B',
+    'BBBBBB',
+    'BB..BB',
+    'B....B',
+  ],
+  spotify: [
+    '..B...',
+    '..B.B.',
+    'B.B.B.',
+    'B.B.BB',
+    'B.B.B.',
+    '..B...',
+  ],
+  gmail: [
+    'BBBBBB',
+    'BB..BB',
+    'B.BB.B',
+    'B....B',
+    'B....B',
+    'BBBBBB',
+  ],
+};
+
+function buildSocialTileSvg(mode, { label, brandColor, iconGrid }) {
+  const W = 114;
+  const H = 42;
+  const isDay = mode === 'day';
+
+  const t = isDay
+    ? {
+        bg: '#f7f8fa',
+        border: '#cfd6e2',
+        screw: '#adb6c4',
+        text: '#101114',
+      }
+    : {
+        bg: '#17191c',
+        border: '#303235',
+        screw: '#3c4048',
+        text: '#f2f3ee',
+      };
+
+  const iconPalette = { '.': null, B: brandColor };
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${escXml(
+    label
+  )}">
+  <title>${escXml(label)}</title>
+
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="9" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
+  <rect x="7" y="13" width="2.5" height="16" rx="1" fill="${brandColor}" opacity="0.9"/>
+  <circle cx="${W - 8}" cy="8" r="1.4" fill="${t.screw}"/>
+
+  <g shape-rendering="crispEdges">
+    ${renderPixelGrid(iconGrid, iconPalette, 17, 15, 2)}
+  </g>
+
+  <text x="36" y="25" font-family="${SANS}" font-size="11.5" font-weight="700" fill="${t.text}">${escXml(
+    label
+  )}</text>
+</svg>
+`;
+}
+
+// ============================================================================
+// 8. assets/card-footer.svg (840 x 42)
+// ============================================================================
+function buildFooterCardSvg(mode) {
+  const W = 840;
+  const H = 42;
+  const isDay = mode === 'day';
+
+  const t = isDay
+    ? {
+        bg: '#f7f8fa',
+        border: '#cfd6e2',
+        screw: '#adb6c4',
+        accent: '#255bfa',
+        text: '#101114',
+        muted: '#5a6270',
+      }
+    : {
+        bg: '#17191c',
+        border: '#303235',
+        screw: '#3c4048',
+        accent: '#72a7ff',
+        text: '#f2f3ee',
+        muted: '#8b919c',
+      };
+
+  const tinyScrews = [
+    [8, 8],
+    [W - 8, 8],
+    [8, H - 8],
+    [W - 8, H - 8],
+  ]
+    .map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="1.4" fill="${t.screw}"/>`)
+    .join('\n    ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Transmission footer">
+  <title>FEARFULLY AND WONDERFULLY MADE. — FAVORED / 524 · END OF TRANSMISSION</title>
+  <style>
+    .status-led { animation: ledPulse 2.6s ease-in-out infinite; }
+    @keyframes ledPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .status-led { animation: none !important; opacity: 1; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.bg}" stroke="${t.border}" stroke-width="1"/>
+
+  <g>
+    ${tinyScrews}
+  </g>
+
+  <rect class="status-led" x="24" y="17" width="8" height="8" fill="${t.accent}" shape-rendering="crispEdges"/>
+  <text x="40" y="25" font-family="${MONO}" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="${t.text}">FEARFULLY AND WONDERFULLY MADE.</text>
+
+  <text x="816" y="25" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="600" letter-spacing="0.6">
+    <tspan fill="${t.muted}">FAVORED / 524  ·  END OF TRANSMISSION </tspan><tspan fill="${t.accent}" font-weight="700">✳</tspan>
+  </text>
+</svg>
+`;
+}
+
 /**
- * Renders all 7 profile SVG cards for the requested theme mode ('day' | 'night')
+ * Renders all profile SVG cards for the requested theme mode ('day' | 'night')
  * and live telemetry metrics. Returns a map of { 'assets/<name>.svg': svgString }.
  */
 export function renderAllCards({
@@ -1251,6 +1628,7 @@ export function renderAllCards({
   clockMinute,
 } = {}) {
   const resolvedMode = mode === 'day' ? 'day' : 'night';
+  const isDay = resolvedMode === 'day';
   const resolvedStats = {
     contributions: stats.contributions ?? 192,
     repositories: stats.repositories ?? 15,
@@ -1308,5 +1686,43 @@ export function renderAllCards({
       langDotColor: '#ff9900',
       emblemGrid: EMBLEM_CREATIVE_CERTS,
     }),
+    'assets/card-stack.svg': buildStackCardSvg(resolvedMode),
+    'assets/card-connect-header.svg': buildConnectHeaderSvg(resolvedMode),
+    'assets/btn-portfolio.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'Portfolio',
+      brandColor: isDay ? '#255bfa' : '#72a7ff',
+      iconGrid: SOCIAL_ICONS.portfolio,
+    }),
+    'assets/btn-github.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'GitHub',
+      brandColor: isDay ? '#101114' : '#f2f3ee',
+      iconGrid: SOCIAL_ICONS.github,
+    }),
+    'assets/btn-instagram.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'Instagram',
+      brandColor: '#e4405f',
+      iconGrid: SOCIAL_ICONS.instagram,
+    }),
+    'assets/btn-facebook.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'Facebook',
+      brandColor: '#1877f2',
+      iconGrid: SOCIAL_ICONS.facebook,
+    }),
+    'assets/btn-discord.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'Discord',
+      brandColor: '#5865f2',
+      iconGrid: SOCIAL_ICONS.discord,
+    }),
+    'assets/btn-spotify.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'Spotify',
+      brandColor: '#1db954',
+      iconGrid: SOCIAL_ICONS.spotify,
+    }),
+    'assets/btn-gmail.svg': buildSocialTileSvg(resolvedMode, {
+      label: 'Email',
+      brandColor: '#ea4335',
+      iconGrid: SOCIAL_ICONS.gmail,
+    }),
+    'assets/card-footer.svg': buildFooterCardSvg(resolvedMode),
   };
 }

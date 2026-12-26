@@ -36,6 +36,10 @@
     .zzz-1 { animation: floatZ 3.6s ease-in-out infinite; }
     .zzz-2 { animation: floatZ 3.6s ease-in-out 1.8s infinite; }
     .clock-sec { transform-origin: 760px 52px; animation: tickHand 60s steps(60, end) infinite; }
+    .cat-stroll { transform: translateX(668px); animation: catStroll 16s linear infinite; }
+    .cat-flip { transform: scaleX(1); animation: catFlip 16s steps(1, end) infinite; }
+    .cat-frame-a { opacity: 1; animation: catFrameA 0.45s steps(1, end) infinite; }
+    .cat-frame-b { opacity: 0; transform: translateY(-2px); animation: catFrameB 0.45s steps(1, end) infinite; }
 
     @keyframes twinkle {
       0%, 100% { opacity: 1; }
@@ -72,10 +76,29 @@
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
+    @keyframes catStroll {
+      0%, 5% { transform: translateX(668px); }
+      45%, 55% { transform: translateX(204px); }
+      95%, 100% { transform: translateX(668px); }
+    }
+    @keyframes catFlip {
+      0% { transform: scaleX(1); }
+      55% { transform: scaleX(-1); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes catFrameA {
+      0%, 49.9% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes catFrameB {
+      0%, 49.9% { opacity: 0; }
+      50%, 100% { opacity: 1; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .star-a, .star-b, .star-c, .sun-rays, .cloud-a, .cloud-b,
       .cursor-blink, .rec-dot, .steam-1, .steam-2,
-      .zzz-1, .zzz-2, .clock-sec {
+      .zzz-1, .zzz-2, .clock-sec,
+      .cat-stroll, .cat-flip, .cat-frame-a, .cat-frame-b {
         animation: none !important;
       }
     }
@@ -815,6 +838,7 @@
         <rect x="444" y="295" width="6" height="5" fill="#303235"/>
       </g>
     </g>
+
   </g>
 
   <!-- Card Border -->
